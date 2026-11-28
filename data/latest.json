@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-27T13:18:53.324796+00:00",
-  "generated_kst": "2026-11-27 22:18",
+  "generated_at": "2026-11-28T12:34:29.557676+00:00",
+  "generated_kst": "2026-11-28 21:34",
   "max_age_days": 14,
   "total": 138,
   "categories": [
     {
       "id": "refund",
       "label": "세액 이슈 (경정청구·수정신고)",
-      "total": 22,
+      "total": 20,
       "items": [
         {
           "title": "정읍시, 부가가치세 경정청구로 3억여 원 환급…6천여 건 전수 검토 - 프레시안",
@@ -19,13 +19,12 @@
           "published_kst": "2026-11-27 15:12",
           "is_dated": true,
           "matched": [],
-          "score": 90,
+          "score": 83,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
             "경정청구",
-            "환급",
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 1
@@ -40,13 +39,12 @@
           "published_kst": "2026-11-27 09:53",
           "is_dated": true,
           "matched": [],
-          "score": 90,
+          "score": 83,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
             "경정청구",
-            "환급",
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 2
@@ -61,20 +59,19 @@
           "published_kst": "2026-11-27 09:52",
           "is_dated": true,
           "matched": [],
-          "score": 90,
+          "score": 83,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
             "경정청구",
-            "환급",
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 3
         },
         {
           "title": "정읍시, 부가세 경정청구로 3억 환급 - 전라일보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jUC1IaDdQbHF1S2xCUER6d2tPSUVDdTJzdi1ITnpjUjJtSzhoUHpmcS1leVJNSmxmTDdaSHhKU1RXV3RUUlhyazJtNkt2RlNyNzljemlpNTlXOTZxVW1ZbXpTZDZnaENMZU5BbdIBcEFVX3lxTE9XMVNTTU9mbjNzWmlyUHY0bVJMQjJHekFvNkkxQ0N2NE1zVF9BSDNCSjlHU0UzVWJvT1VKYzFWdHJJUXZPY3pCekdpNkVXWm1QN2duMFZPdzg4NEFCNGlhaDc5b0F2R2dhcDBEaW1YNFo?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZWVdWNEczVHNVakhfc1oxSHFTd1VDNGgwaHM2MHZwXzJab2ZvN0RWQU9HbWFsaG5mRzhzdFBMU29QZHJIMzg3QmxHcEFtek16NkRoSXF5eDhJekFNYUFDSkZSazlteko1cGlELWtR0gFwQVVfeXFMT1cxU1NNT2ZuM3NaaXJQdjRtUkxCMkd6QW82STFDQ3Y0TXNUX0FIM0JKOUdTRTNVYm9PVUpjMVZ0cklRdk9jekJ6R2k2RVdabVA3Z24wVk93ODg0QUI0aWFoNzlvQXZHZ2FwMERpbVg0Wg?oc=5",
           "summary": "정읍시, 부가세 경정청구로 3억 환급 전라일보",
           "published": "Fri, 27 Nov 2026 00:48:57 GMT",
           "source": "경정청구",
@@ -82,13 +79,12 @@
           "published_kst": "2026-11-27 09:48",
           "is_dated": true,
           "matched": [],
-          "score": 90,
+          "score": 83,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
             "경정청구",
-            "환급",
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 4
@@ -103,13 +99,12 @@
           "published_kst": "2026-11-27 09:42",
           "is_dated": true,
           "matched": [],
-          "score": 90,
+          "score": 83,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
             "경정청구",
-            "환급",
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 5
@@ -124,7 +119,7 @@
           "published_kst": "2026-11-25 06:00",
           "is_dated": true,
           "matched": [],
-          "score": 73,
+          "score": 68,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
@@ -147,7 +142,7 @@
             "환급",
             "세액공제"
           ],
-          "score": 72,
+          "score": 65,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
@@ -159,46 +154,6 @@
             "출범"
           ],
           "rank": 7
-        },
-        {
-          "title": "[정읍소식]지출 부가세 경정 청구, 환급받아 3억 확보 등 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92VnhRUWpCMFUwQU5pTW51UmZDbndMM3JlRUJROXgxdHU1bXhiV2FaRXVjVHhuZjdSODFNUjI2QWwwRUMtMUhFTkZmVTNrd1dNbU5yRVZGRHFodlFtS2pERDRBU1ZkSDFmWFEwS0N4UmIzd3BPcHhFWNIBeEFVX3lxTE92VnhRUWpCMFUwQU5pTW51UmZDbndMM3JlRUJROXgxdHU1bXhiV2FaRXVjVHhuZjdSODFNUjI2QWwwRUMtMUhFTkZmVTNrd1dNbU5yRVZGRHFodlFtS2pERDRBU1ZkSDFmWFEwS0N4UmIzd3BPcHhFWA?oc=5",
-          "summary": "[정읍소식]지출 부가세 경정 청구, 환급받아 3억 확보 등 뉴시스",
-          "published": "Fri, 27 Nov 2026 04:50:06 GMT",
-          "source": "경정청구",
-          "published_at": "2026-11-27T04:50:06+00:00",
-          "published_kst": "2026-11-27 13:50",
-          "is_dated": true,
-          "matched": [],
-          "score": 65,
-          "level": "상",
-          "level_hint": "우선 확인",
-          "reasons": [
-            "환급",
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 8
-        },
-        {
-          "title": "해저통신케이블 투자에 세액공제 추진…안상훈 의원, 조특법 개정안 발의 - 세정일보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxSTVEM1R3LTVUa0daWWRzM05yMG41Z1c0T2pleGpHYm5IZGtPUjR2dkQyejRJVzltbWFRRzg0SWFjTXVLWUFhbENZVlRCUWxHOE01aFpiUjl2U1d2d3UyZ0NxNWd5VWdvdUZoNw?oc=5",
-          "summary": "해저통신케이블 투자에 세액공제 추진…안상훈 의원, 조특법 개정안 발의 세정일보",
-          "published": "Tue, 24 Nov 2026 06:03:46 GMT",
-          "source": "통합투자세액공제",
-          "published_at": "2026-11-24T06:03:46+00:00",
-          "published_kst": "2026-11-24 15:03",
-          "is_dated": true,
-          "matched": [],
-          "score": 65,
-          "level": "상",
-          "level_hint": "우선 확인",
-          "reasons": [
-            "세액공제",
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 9
         },
         {
           "title": "심사 문턱도 밟지 못한 무신고자의 경정청구 [심사청구] - 조세일보",
@@ -217,7 +172,64 @@
             "경정청구"
           ],
           "demoted": [],
+          "rank": 8
+        },
+        {
+          "title": "˝웹툰은 되고 게임은 안 되나˝…게임 제작비도 세액공제 청원:동아경제신문 & daenews.co.kr - 동아경제",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FMDlPcC00bmFsOHg4YmVDWEFkUDhaellqRy1FV0w5ektaMHA3SGIzcnRhMERXYktBQWFPSkRiVkNodVVGWXE1cm95b3FubDg5YWFYVHozM2IzdDNpNFRIcDNn0gFiQVVfeXFMTUUwOU9wLTRuYWw4eDhiZUNYQWRQOFp6WWpHLUVXTDl6S1owcDdIYjNydGEwRFdiS0FBYU9KRGJWQ2h1VUZZcTVyb3lvcW5sODlhYVhUejMzYjN0M2k0VEhwM2c?oc=5",
+          "summary": "˝웹툰은 되고 게임은 안 되나˝…게임 제작비도 세액공제 청원:동아경제신문 & daenews.co.kr 동아경제",
+          "published": "Fri, 27 Nov 2026 08:47:38 GMT",
+          "source": "R&D 세액공제",
+          "published_at": "2026-11-27T08:47:38+00:00",
+          "published_kst": "2026-11-27 17:47",
+          "is_dated": true,
+          "matched": [],
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "세액공제"
+          ],
+          "demoted": [],
+          "rank": 9
+        },
+        {
+          "title": "[정읍소식]지출 부가세 경정 청구, 환급받아 3억 확보 등 - 뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92VnhRUWpCMFUwQU5pTW51UmZDbndMM3JlRUJROXgxdHU1bXhiV2FaRXVjVHhuZjdSODFNUjI2QWwwRUMtMUhFTkZmVTNrd1dNbU5yRVZGRHFodlFtS2pERDRBU1ZkSDFmWFEwS0N4UmIzd3BPcHhFWNIBeEFVX3lxTE92VnhRUWpCMFUwQU5pTW51UmZDbndMM3JlRUJROXgxdHU1bXhiV2FaRXVjVHhuZjdSODFNUjI2QWwwRUMtMUhFTkZmVTNrd1dNbU5yRVZGRHFodlFtS2pERDRBU1ZkSDFmWFEwS0N4UmIzd3BPcHhFWA?oc=5",
+          "summary": "[정읍소식]지출 부가세 경정 청구, 환급받아 3억 확보 등 뉴시스",
+          "published": "Fri, 27 Nov 2026 04:50:06 GMT",
+          "source": "경정청구",
+          "published_at": "2026-11-27T04:50:06+00:00",
+          "published_kst": "2026-11-27 13:50",
+          "is_dated": true,
+          "matched": [],
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "환급"
+          ],
+          "demoted": [],
           "rank": 10
+        },
+        {
+          "title": "[정읍소식]지출 부가가치세 경정 청구, 환급받아 3억 확보 등 - 뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaGlJLUdwYmVLUFFuTE5zVTlOdXdKMHRTOTNFbHBFalZHdnVyd0RSZHVvT29ROVg2REhoTzBoRE1iaC1SdVFyeUl2TTFNeHlkdHRDOEtaOWpOcVRHeGotYdIBeEFVX3lxTE92VnhRUWpCMFUwQU5pTW51UmZDbndMM3JlRUJROXgxdHU1bXhiV2FaRXVjVHhuZjdSODFNUjI2QWwwRUMtMUhFTkZmVTNrd1dNbU5yRVZGRHFodlFtS2pERDRBU1ZkSDFmWFEwS0N4UmIzd3BPcHhFWA?oc=5",
+          "summary": "[정읍소식]지출 부가가치세 경정 청구, 환급받아 3억 확보 등 뉴시스",
+          "published": "Fri, 27 Nov 2026 04:50:06 GMT",
+          "source": "경정청구",
+          "published_at": "2026-11-27T04:50:06+00:00",
+          "published_kst": "2026-11-27 13:50",
+          "is_dated": true,
+          "matched": [],
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "환급"
+          ],
+          "demoted": [],
+          "rank": 11
         },
         {
           "title": "[피해예방주의보] 피부 미용시술, 계약조건과 부작용 정보 확인해야",
@@ -238,7 +250,7 @@
             "환급"
           ],
           "demoted": [],
-          "rank": 11
+          "rank": 12
         },
         {
           "title": "데이터센터 경쟁력 막는 세액공제 제도 - 한국경제",
@@ -257,7 +269,7 @@
             "세액공제"
           ],
           "demoted": [],
-          "rank": 12
+          "rank": 13
         },
         {
           "title": "[단독] 국세청 조사대로 법인세 낸 인천공항공사, 4년치 환급 거부 뒤집었다 - 필드뉴스",
@@ -276,26 +288,26 @@
             "환급"
           ],
           "demoted": [],
-          "rank": 13
+          "rank": 14
         },
         {
-          "title": "정읍시, 부가가치세 6천여건 샅샅이 뒤져 3억원 돌려받아 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZQ1M1SF85RVBEVE8wb3hwY210ZDJ3blhraUs2bTVtNmFsS3h2b1Z3YlRid1d1eVJxTTFGYTFKY3ppakZtZUdGZXVpSHJBajZYQXAtcGFpa3EwcDjSAWBBVV95cUxPTDlMcWFtVS1rRHN5elN4RlBZN3lEWUxXS2N6UG16cHVpbWJWN0ZKNXdWMy1sWm1RdFM3Z2pqX1dtVDAzdzlUWTlVZmJYNGVTSnU4ZlhTVUpFcERrcXRrR0w?oc=5",
-          "summary": "정읍시, 부가가치세 6천여건 샅샅이 뒤져 3억원 돌려받아 연합뉴스",
-          "published": "Fri, 27 Nov 2026 00:45:43 GMT",
-          "source": "경정청구",
-          "published_at": "2026-11-27T00:45:43+00:00",
-          "published_kst": "2026-11-27 09:45",
+          "title": "[칼럼] 가짜 세금계산서라고 무조건 40%인가…가산세는 ‘괘씸죄’가 아니다 - 이택스뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WcXQ0clZEaUJUdnkxUWd3OXNFY0JtUHYwVG5sQzNUVldBbm1GYnRBSlA3VGxKZi1LcTJYMHIxaGNXX29CczRQTG9qVFlEcVF0UzhCQ19RTjl6NDFBUHlLbVBMUFpjaFRReVE?oc=5",
+          "summary": "[칼럼] 가짜 세금계산서라고 무조건 40%인가…가산세는 ‘괘씸죄’가 아니다 이택스뉴스",
+          "published": "Fri, 20 Nov 2026 01:05:00 GMT",
+          "source": "가산세",
+          "published_at": "2026-11-20T01:05:00+00:00",
+          "published_kst": "2026-11-20 10:05",
           "is_dated": true,
           "matched": [],
           "score": 50,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
-            "24시간 내"
+            "가산세"
           ],
           "demoted": [],
-          "rank": 14
+          "rank": 15
         },
         {
           "title": "대법 “가짜세금계산서라도 ‘세수감소 인식’ 없으면 부당가산세 불가” - 세정일보",
@@ -314,7 +326,7 @@
             "가산세"
           ],
           "demoted": [],
-          "rank": 15
+          "rank": 16
         },
         {
           "title": "[단독] \"美커버드콜 ETF 분배금 과세 잘못됐다\"…첫 환급 결정 - 한국경제",
@@ -333,7 +345,7 @@
             "환급"
           ],
           "demoted": [],
-          "rank": 16
+          "rank": 17
         },
         {
           "title": "[단독] 과세관청, 서학개미 이의제기 첫 인정…美 커버드콜 분배금 환급 잇따르나 - 한국경제",
@@ -352,16 +364,16 @@
             "환급"
           ],
           "demoted": [],
-          "rank": 17
+          "rank": 18
         },
         {
-          "title": "[KHARN칸] AI 데이터센터 투자 활성화 조세지원 확대 - kharn.kr",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yakwzaWJ4UmtoWjNFQkM5ODhaQ01OV3hBZVdxS3BnQmRTSTZhYVhTZ2tDV085X09KbFBhSVlHMF8zSGlTakxQSmQ4YVE5Qko1dnc2VnIwMHNNWjhEVkE?oc=5",
-          "summary": "[KHARN칸] AI 데이터센터 투자 활성화 조세지원 확대 kharn.kr",
-          "published": "Thu, 26 Nov 2026 08:15:45 GMT",
-          "source": "통합투자세액공제",
-          "published_at": "2026-11-26T08:15:45+00:00",
-          "published_kst": "2026-11-26 17:15",
+          "title": "정읍시, 부가가치세 6천여건 샅샅이 뒤져 3억원 돌려받아 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZQ1M1SF85RVBEVE8wb3hwY210ZDJ3blhraUs2bTVtNmFsS3h2b1Z3YlRid1d1eVJxTTFGYTFKY3ppakZtZUdGZXVpSHJBajZYQXAtcGFpa3EwcDjSAWBBVV95cUxPTDlMcWFtVS1rRHN5elN4RlBZN3lEWUxXS2N6UG16cHVpbWJWN0ZKNXdWMy1sWm1RdFM3Z2pqX1dtVDAzdzlUWTlVZmJYNGVTSnU4ZlhTVUpFcERrcXRrR0w?oc=5",
+          "summary": "정읍시, 부가가치세 6천여건 샅샅이 뒤져 3억원 돌려받아 연합뉴스",
+          "published": "Fri, 27 Nov 2026 00:45:43 GMT",
+          "source": "경정청구",
+          "published_at": "2026-11-27T00:45:43+00:00",
+          "published_kst": "2026-11-27 09:45",
           "is_dated": true,
           "matched": [],
           "score": 43,
@@ -369,7 +381,7 @@
           "level_hint": "확인 권장",
           "reasons": [],
           "demoted": [],
-          "rank": 18
+          "rank": 19
         },
         {
           "title": "[안덕수 청문회] “가짜 기부금 영수증 막는 ‘전자발급’ 이용률 63% 그쳐…세제 혜택 등 유인책 넓혀야”",
@@ -392,66 +404,34 @@
           "demoted": [
             "인사"
           ],
-          "rank": 19
-        },
-        {
-          "title": "김경하 \"반도체 등 첨단산업, 세제 혜택 기한 늘려야\" [세제개편 토론회] - 조세일보",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOTRwMXNaZ1Fla3Qyd3RJeTdQZlZMSmhWdVk4NXJGb0ZLQldnM214ZkRSV242a3doTkFjRGFrdlpmYlZMS3BicVVaemN6UEFnRG81bjE2U05DOERJS0dz?oc=5",
-          "summary": "김경하 \"반도체 등 첨단산업, 세제 혜택 기한 늘려야\" [세제개편 토론회] 조세일보",
-          "published": "Mon, 23 Nov 2026 09:00:00 GMT",
-          "source": "통합투자세액공제",
-          "published_at": "2026-11-23T09:00:00+00:00",
-          "published_kst": "2026-11-23 18:00",
-          "is_dated": true,
-          "matched": [],
-          "score": 38,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [],
-          "demoted": [],
           "rank": 20
-        },
-        {
-          "title": "김우영 의원 , “ 사이버보안은 비용 아닌 필수 투자 ” … 정보보호 투자 · 고용 세제지원법 대표발의 - 경기매일",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGNlMyT3NYUVYxYzVsUjNPYjFNR3N1NW5WQzg2U1lzQzRqUF9nTDU3TTdFOXZJcjcyY3d4X0FOTGVfbjBza0kwRHJDSW1mLTV4Z3J4bUVGNVhMNWs5OVMxWU54ZWpBSVU?oc=5",
-          "summary": "김우영 의원 , “ 사이버보안은 비용 아닌 필수 투자 ” … 정보보호 투자 · 고용 세제지원법 대표발의 경기매일",
-          "published": "Sun, 22 Nov 2026 04:23:41 GMT",
-          "source": "통합투자세액공제",
-          "published_at": "2026-11-22T04:23:41+00:00",
-          "published_kst": "2026-11-22 13:23",
-          "is_dated": true,
-          "matched": [],
-          "score": 38,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [],
-          "demoted": [],
-          "rank": 21
-        },
-        {
-          "title": "\"사이버보안은 비용 아닌 필수 투자\"… 김우영 의원, 정보보호 투자·고용 세제지원법 대표발의 - 은평시민신문",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yVDJRbVFiMTllTm13Q3JJNDFIQnFzT0RSMHF1OG9VdVM1Y1I3Z1ROb2I0UnVGNmsteTNwYmwycG5KWmRSRGE1M25uc0NPU2ZZbXA1bU93djZCNTVzbENTTk9HMjBScHM?oc=5",
-          "summary": "\"사이버보안은 비용 아닌 필수 투자\"… 김우영 의원, 정보보호 투자·고용 세제지원법 대표발의 은평시민신문",
-          "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "source": "통합투자세액공제",
-          "published_at": "2026-11-18T08:00:00+00:00",
-          "published_kst": "2026-11-18 17:00",
-          "is_dated": true,
-          "matched": [],
-          "score": 35,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [],
-          "demoted": [],
-          "rank": 22
         }
       ]
     },
     {
       "id": "reform",
       "label": "주요 세법 개정",
-      "total": 29,
+      "total": 31,
       "items": [
+        {
+          "title": "“양돈 세제개선 법안 연내 국회 통과 목표” - 축산신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03M25jZTdEMHdKOVZITXFoTy16Q3hNd3ROT0M0VzZNTC1NRXZGX1VTTU9ZdDdERWgyM0JuVEMtcGJFT2RxMDBzMkM4WThPVnZuZks0ejlDVlVYcGdPY0VIYmZ2QkVfaFNo?oc=5",
+          "summary": "“양돈 세제개선 법안 연내 국회 통과 목표” 축산신문",
+          "published": "Wed, 18 Nov 2026 06:58:02 GMT",
+          "source": "조특법 개정",
+          "published_at": "2026-11-18T06:58:02+00:00",
+          "published_kst": "2026-11-18 15:58",
+          "is_dated": true,
+          "matched": [],
+          "score": 50,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "국회 통과"
+          ],
+          "demoted": [],
+          "rank": 1
+        },
         {
           "title": "'종부세' 못 좁히고 '전기차 공제' 못 정하고…세법개정안 처리 진통 - 머니투데이 - 머니투데이",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVElnYWVYU090YzlnbEVuN2N5NjhEMWVKb0ZwUnhyUWg3bFVKclE5WElxZG1JalIyNHUtYzRUZkpqS1NUeDZrUTZScFN0ZDJ1TmFWR29pVzlQbTQtYjZFeHQ0clFlZlZCd091M9IBckFVX3lxTE1wbDh1ZDNZOHhyRmZIRF9LcnB1bzhyd09Zb1E2WkhvTENVZXB3dDFhcUdlVGxReTVoN2ljb19JclRyS3drV3kyMlQxTkl4RzB2T25qSTVhWHduTEl5VUNJSTVrSmwwTUl1RjZLREtfd2JsQQ?oc=5",
@@ -460,26 +440,6 @@
           "source": "세법개정안",
           "published_at": "2026-11-27T06:32:09+00:00",
           "published_kst": "2026-11-27 15:32",
-          "is_dated": true,
-          "matched": [],
-          "score": 52,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안",
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 1
-        },
-        {
-          "title": "벤처투자 세제 '상시화'·업력 10년으로 확대…세법개정안 국회 심사 막바지, 엔젤 소득공제는 2028년까지 유지 - ISSUE ON (이슈온)",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTWdHeW5EdHdGNEs0b3dEaWhpRHhJUHNIQ25OSHA4SEt4UzZlQ0Q2WlBmUlRNckJTcEhyVGR0MkU2UkwzTUFsRUY0MC1hYlc1ajF6RmpOeFZGTmpydVp3dXdLeFUyODJ2dzdn?oc=5",
-          "summary": "벤처투자 세제 '상시화'·업력 10년으로 확대…세법개정안 국회 심사 막바지, 엔젤 소득공제는 2028년까지 유지 ISSUE ON (이슈온)",
-          "published": "Thu, 26 Nov 2026 00:05:22 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-26T00:05:22+00:00",
-          "published_kst": "2026-11-26 09:05",
           "is_dated": true,
           "matched": [],
           "score": 45,
@@ -492,6 +452,44 @@
           "rank": 2
         },
         {
+          "title": "교단장들, 상증세법 시행령 개정·평등법안에 공동 대응 - 기독일보",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42cVBQS3hpMTJuZUpFUEZpYUczOXE3aGV1NHU4RkM2WXFDRzBlV0NvUUctb2gyV0FDZmhiOWlHVmdCUW1URl90UE5TY0tjVjF6UjJyc29qWdIBXEFVX3lxTE4zZGhqUndudDVuem9yTUJQU1lXRDNaa2dyeTByaElLNmNvbHRmLS0tQllIWVVhSjExUVlsd2x2LXZrb3owNlJJVmEwYjZJMHFyaDI4UlpOWV9qSDhS?oc=5",
+          "summary": "교단장들, 상증세법 시행령 개정·평등법안에 공동 대응 기독일보",
+          "published": "Mon, 23 Nov 2026 10:51:32 GMT",
+          "source": "시행령 개정",
+          "published_at": "2026-11-23T10:51:32+00:00",
+          "published_kst": "2026-11-23 19:51",
+          "is_dated": true,
+          "matched": [],
+          "score": 43,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "시행령"
+          ],
+          "demoted": [],
+          "rank": 3
+        },
+        {
+          "title": "김석기, 게임물도 세액공제 대상 포함 추진…비수도권 제작 시 공제율 10%p 추가 - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UVGFmN3RJbEhnWjgzb0k5ZUdHRWh6Ymo0MDd3LUJJWDljMTJtQjB5MGFUcWdBaGJWWDMxeEFkYi1kbFBuM2U3VzdHSlF3UXlPNld3YlBPejhDcFVsQXBxaS1EWEZIalY1bW14ag?oc=5",
+          "summary": "김석기, 게임물도 세액공제 대상 포함 추진…비수도권 제작 시 공제율 10%p 추가 세정일보",
+          "published": "Sun, 22 Nov 2026 22:36:58 GMT",
+          "source": "조특법 개정",
+          "published_at": "2026-11-22T22:36:58+00:00",
+          "published_kst": "2026-11-23 07:36",
+          "is_dated": true,
+          "matched": [],
+          "score": 43,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "세액공제"
+          ],
+          "demoted": [],
+          "rank": 4
+        },
+        {
           "title": "국힘·개혁신당 '주거혁신포럼', 재경위 조세소위에 세법개정안 수정안 전달 - 뉴시스",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsR2hwV0w1Sm1CS1hJY2dQSU91Vk1tMEJHZEppMHRRWW5mWGp6eThtam02SDNKYkxFWWI3YU8zc2hmMnAxUlE1N2hwdzV6ZTZ1ZEZLZ3pJdUZFc19BeTQzUNIBeEFVX3lxTFBTQ3RqRHJUdkJKdERiNkRQTWhhMFZZM1gta3M5MU5MSk14Y3RRYmM5d0ZPd2hQcGRiQ3FlZG9VMjJSRlRaNDlkUlYtNkpCTVNSZTM0UEpwYk5WaWZpal9EN0RVdUNYZUEzVmtGUWtkeV9EbjVuVk80MA?oc=5",
           "summary": "국힘·개혁신당 '주거혁신포럼', 재경위 조세소위에 세법개정안 수정안 전달 뉴시스",
@@ -501,14 +499,14 @@
           "published_kst": "2026-11-25 12:05",
           "is_dated": true,
           "matched": [],
-          "score": 45,
+          "score": 40,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
             "개정안"
           ],
           "demoted": [],
-          "rank": 3
+          "rank": 5
         },
         {
           "title": "[포토] 정부 세법개정안 수정 요구안 전달하는 조정훈·박수민 의원 - 파이낸스투데이",
@@ -520,45 +518,7 @@
           "published_kst": "2026-11-25 11:29",
           "is_dated": true,
           "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 4
-        },
-        {
-          "title": "수도권 주거혁신포럼, '정부 세법개정안 수정 요청' - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0OTdJOTBZVGs0VTF0cmdIVXkxWGFHUE5Vb1JGSXZ4RkcxQ21XTy10QVl1Z0RJYmZRS2hILVA4S2pYZ1pUb0Z1bWhPSQ?oc=5",
-          "summary": "수도권 주거혁신포럼, '정부 세법개정안 수정 요청' 뉴스1",
-          "published": "Wed, 25 Nov 2026 02:14:32 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-25T02:14:32+00:00",
-          "published_kst": "2026-11-25 11:14",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 5
-        },
-        {
-          "title": "재경위원장에게 정부 세법개정안 수정요구서 전달하는 박수민 의원 - 뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3QmpNY1VFMklHZ2ZQdkpKRlc0Q1VHWFpvcjdnWjd5c29nRlVGcVZGRTRyTXV5SzE0cENMVzhDUU9BaDV2OEpsSVoxaw?oc=5",
-          "summary": "재경위원장에게 정부 세법개정안 수정요구서 전달하는 박수민 의원 뉴스1",
-          "published": "Wed, 25 Nov 2026 02:14:29 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-25T02:14:29+00:00",
-          "published_kst": "2026-11-25 11:14",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
+          "score": 40,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
@@ -568,16 +528,16 @@
           "rank": 6
         },
         {
-          "title": "세법개정안 입장문 전달하는 수도권 주거혁신포럼 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15ZEZlZnkwSFdDUjZfT0tULUR6RnJJQmtrRC1TcDNJb3JvSjk0cTdvdTMxRWtYZWZseVNvZ1diVFU1SjBGNURLNzFodTkxMk9EbnI1WmZvNUZFN0RXWE9JQThubndCZDZsczdrU3JwNm9JOENiSUxQbdIBeEFVX3lxTE15ZEZlZnkwSFdDUjZfT0tULUR6RnJJQmtrRC1TcDNJb3JvSjk0cTdvdTMxRWtYZWZseVNvZ1diVFU1SjBGNURLNzFodTkxMk9EbnI1WmZvNUZFN0RXWE9JQThubndCZDZsczdrU3JwNm9JOENiSUxQbQ?oc=5",
-          "summary": "세법개정안 입장문 전달하는 수도권 주거혁신포럼 뉴시스",
-          "published": "Wed, 25 Nov 2026 01:42:08 GMT",
+          "title": "수도권 주거혁신포럼, '정부 세법개정안 수정 요청' - 뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91YzhUMk9HQ2VaSkRfTTJNZVZvT0Z5Y0JuaGhXdXkyQTc0bWxyMkZCRnZpX05vUzV0dzdNZnZ0Q1dVdV82cTFoWjN4OA?oc=5",
+          "summary": "수도권 주거혁신포럼, '정부 세법개정안 수정 요청' 뉴스1",
+          "published": "Wed, 25 Nov 2026 02:14:14 GMT",
           "source": "세법개정안",
-          "published_at": "2026-11-25T01:42:08+00:00",
-          "published_kst": "2026-11-25 10:42",
+          "published_at": "2026-11-25T02:14:14+00:00",
+          "published_kst": "2026-11-25 11:14",
           "is_dated": true,
           "matched": [],
-          "score": 45,
+          "score": 40,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
@@ -585,63 +545,6 @@
           ],
           "demoted": [],
           "rank": 7
-        },
-        {
-          "title": "수도권 주거혁신포럼, 이재명정부의 세법개정안 입장문 전달 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsSy1rQkROS293RjhOSWt0VUhZX1VuTDRwMlJfQWk3d3lUbzR6b1Y3MjdKZTJGWkJQVVVoSFpoQXpkYWwzcjM0ZnNoYVUyZmw4UHQ4Z2o4aXNha3J1ZTBneWdiRW50YVVkeElVYVBrRzQ1V3JZRjBNetIBeEFVX3lxTFBsSy1rQkROS293RjhOSWt0VUhZX1VuTDRwMlJfQWk3d3lUbzR6b1Y3MjdKZTJGWkJQVVVoSFpoQXpkYWwzcjM0ZnNoYVUyZmw4UHQ4Z2o4aXNha3J1ZTBneWdiRW50YVVkeElVYVBrRzQ1V3JZRjBNeg?oc=5",
-          "summary": "수도권 주거혁신포럼, 이재명정부의 세법개정안 입장문 전달 뉴시스",
-          "published": "Wed, 25 Nov 2026 01:41:20 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-25T01:41:20+00:00",
-          "published_kst": "2026-11-25 10:41",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 8
-        },
-        {
-          "title": "세법개정안 입장 밝히는 수도권 주거혁신포럼 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lY1ZoN0lVWnNwUVIxUlNkYXYyQm4zSm9GWVEyUUxzLXM5a3EwTkVHcHE3N1ZPQnRWeHZKbUtYcHFwbk81dWt3YVRJU01hOHQza1NUc0lqRkk4bGhMUncxZA?oc=5",
-          "summary": "세법개정안 입장 밝히는 수도권 주거혁신포럼 뉴시스",
-          "published": "Wed, 25 Nov 2026 01:41:20 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-25T01:41:20+00:00",
-          "published_kst": "2026-11-25 10:41",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 9
-        },
-        {
-          "title": "수도권 주거혁신포럼 재경부 차관에 이재명정부 세법개정안 입장문 전달 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BVkdQU3Zxc09DLW5VVlM0ZEU4M1phM001dW1zbmlBYzh3a0dqME1IUzBSeWFjbDVZUHRGWkExanVvNlB4YVIwQXZmc3JYenNrdGxEWmlZR3prV09fS0FJYUU0THZkZTVRV2I3UWplRkNPV0pvWWF6YdIBeEFVX3lxTE5BVkdQU3Zxc09DLW5VVlM0ZEU4M1phM001dW1zbmlBYzh3a0dqME1IUzBSeWFjbDVZUHRGWkExanVvNlB4YVIwQXZmc3JYenNrdGxEWmlZR3prV09fS0FJYUU0THZkZTVRV2I3UWplRkNPV0pvWWF6YQ?oc=5",
-          "summary": "수도권 주거혁신포럼 재경부 차관에 이재명정부 세법개정안 입장문 전달 뉴시스",
-          "published": "Wed, 25 Nov 2026 01:28:42 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-25T01:28:42+00:00",
-          "published_kst": "2026-11-25 10:28",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 10
         },
         {
           "title": "세법개정안 관련 입장 밝히는 박수민 의원 - 뉴시스",
@@ -653,14 +556,14 @@
           "published_kst": "2026-11-25 10:21",
           "is_dated": true,
           "matched": [],
-          "score": 45,
+          "score": 40,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
             "개정안"
           ],
           "demoted": [],
-          "rank": 11
+          "rank": 8
         },
         {
           "title": "국힘-개혁신당 “세법개정안 철회해야…다음 총선은 부동산 심판선거” - 동아일보",
@@ -679,7 +582,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 12
+          "rank": 9
         },
         {
           "title": "국힘·개혁신당 '수도권 주거 혁신포럼' 의원들 \"부동산 세법개정안 전면 수정하라\" - 에브리뉴스 EveryNews",
@@ -698,26 +601,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 13
-        },
-        {
-          "title": "野, 이재명 정부 세법 개정안 비판 \"다음 총선은 부동산 심판 선거\" - 한국일보",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vNWpPeUZmQTVWTEhvMDBWY1REc0FuU2w2c3BVRWdqZi1hTnY1LS1nUVdPYU9XcjlSanJTd0l6TjNOZDlfQ0g3b2ZzR0FFZGI2V1Z0bEwyZThNU2xmalp0UzlfQkZ2QXZDRkZNaHVn?oc=5",
-          "summary": "野, 이재명 정부 세법 개정안 비판 \"다음 총선은 부동산 심판 선거\" 한국일보",
-          "published": "Mon, 23 Nov 2026 02:29:00 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-23T02:29:00+00:00",
-          "published_kst": "2026-11-23 11:29",
-          "is_dated": true,
-          "matched": [],
-          "score": 40,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 14
+          "rank": 10
         },
         {
           "title": "野의원모임 \"부동산 세법개정안 수정해야…총선 연계 안돼\" - 매일경제 마켓",
@@ -736,7 +620,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 15
+          "rank": 11
         },
         {
           "title": "국민의힘·개혁신당 수도권 의원 모임 “정부 세법 개정안, 국민 이사 발목 잡아…4대 원칙·8대 수정 요구” - 세정일보",
@@ -755,7 +639,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 16
+          "rank": 12
         },
         {
           "title": "수도권주거혁신포럼 \"세법개정안 철회 안 하면 총선은 부동산 심판 선거\" - 뉴스웍스",
@@ -774,7 +658,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 17
+          "rank": 13
         },
         {
           "title": "세법개정안 관련 입장 밝히는 수도권 주거혁신포럼 - 뉴스1",
@@ -793,7 +677,7 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 18
+          "rank": 14
         },
         {
           "title": "정부 세법개정안에 대한 입장 발표 기자회견 - 뉴시스",
@@ -812,30 +696,11 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 19
-        },
-        {
-          "title": "수도권주거혁신포럼, 정부 세법개정안 관련 입장발표 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WeXlSSUIwZUVTUEg2amFnNWJqbTRLa0prcFBodkozdVpGRzVTMW44YkVoS0haLU43TDc1Vnh1T2hQdFhCN0JtbENmRl9iNjNHYVJrLTI2Ukt4QkXSAWBBVV95cUxPM3ducDJrU2lIdTJELXlCSk5SSi1xMUx2M1dYODU4NUF3UWR6STF0d21RbWkzTjFoYlVyc2xiNE5aS28wSmczTjVuWldkM0NXWjBRMWgwRGFVUnVvbHVzTE4?oc=5",
-          "summary": "수도권주거혁신포럼, 정부 세법개정안 관련 입장발표 연합뉴스",
-          "published": "Mon, 23 Nov 2026 00:50:51 GMT",
-          "source": "세법개정안",
-          "published_at": "2026-11-23T00:50:51+00:00",
-          "published_kst": "2026-11-23 09:50",
-          "is_dated": true,
-          "matched": [],
-          "score": 40,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안"
-          ],
-          "demoted": [],
-          "rank": 20
+          "rank": 15
         },
         {
           "title": "수도권주거혁신포럼, 이재명 정부 세법개정안에 대한 입장 발표 기자회견 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0NE1qc1VIZmx2Tjc1RV9wOWcybDZsdEdyQnRCMjZ1RjFuaGNQekJaZ3FCZ0p0bUdKXy1mR1lZTlFMMjZqalhYTGJJMWE0LXhObFU0S3NmTWppOWhYWnZadHVud1h5b1RDdDZ0XzlPa1pnOW40anVHNdIBeEFVX3lxTFB0NE1qc1VIZmx2Tjc1RV9wOWcybDZsdEdyQnRCMjZ1RjFuaGNQekJaZ3FCZ0p0bUdKXy1mR1lZTlFMMjZqalhYTGJJMWE0LXhObFU0S3NmTWppOWhYWnZadHVud1h5b1RDdDZ0XzlPa1pnOW40anVHNQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyWjFiZlRDZjVhTXV6Zjlmc0tjMGI0N0VnV01MUTZ6ajlEc0hLaE03dVZJclU3ZnBZcVRFRlZTRFg4N0EwVTlBb2M1ZzZXN3YtV0QybWUwd0FROTdaaUFYRw?oc=5",
           "summary": "수도권주거혁신포럼, 이재명 정부 세법개정안에 대한 입장 발표 기자회견 뉴시스",
           "published": "Mon, 23 Nov 2026 00:33:39 GMT",
           "source": "세법개정안",
@@ -850,7 +715,24 @@
             "개정안"
           ],
           "demoted": [],
-          "rank": 21
+          "rank": 16
+        },
+        {
+          "title": "[KHARN칸] AI 데이터센터 투자 활성화 조세지원 확대 - kharn.kr",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yakwzaWJ4UmtoWjNFQkM5ODhaQ01OV3hBZVdxS3BnQmRTSTZhYVhTZ2tDV085X09KbFBhSVlHMF8zSGlTakxQSmQ4YVE5Qko1dnc2VnIwMHNNWjhEVkE?oc=5",
+          "summary": "[KHARN칸] AI 데이터센터 투자 활성화 조세지원 확대 kharn.kr",
+          "published": "Thu, 26 Nov 2026 08:15:45 GMT",
+          "source": "조특법 개정",
+          "published_at": "2026-11-26T08:15:45+00:00",
+          "published_kst": "2026-11-26 17:15",
+          "is_dated": true,
+          "matched": [],
+          "score": 33,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 17
         },
         {
           "title": "이평환 평택세무사회 간사, '회계사법 개정 반대' 국회 앞 시위",
@@ -864,17 +746,16 @@
           "matched": [
             "개정안"
           ],
-          "score": 37,
-          "level": "중",
-          "level_hint": "확인 권장",
+          "score": 30,
+          "level": "하",
+          "level_hint": "참고",
           "reasons": [
-            "개정안",
-            "24시간 내"
+            "개정안"
           ],
           "demoted": [
             "출신"
           ],
-          "rank": 22
+          "rank": 18
         },
         {
           "title": "이경희 여성세무사회 부회장, \"회계사법 개정 반대\"…국회 앞 20번째 1인 시위",
@@ -888,30 +769,6 @@
           "matched": [
             "개정안"
           ],
-          "score": 37,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "개정안",
-            "24시간 내"
-          ],
-          "demoted": [
-            "출신"
-          ],
-          "rank": 23
-        },
-        {
-          "title": "이종탁 서울세무사회장, 국회 앞 1인 시위…“회계사 이해충돌 입법 철회하라”",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61254",
-          "summary": "이종탁 서울지방세무사회장이 25일 국회 정문 앞에서 공인회계사 출신 국회의원들이 발의한 ‘공인회계사법 개정안’과 ‘회계기본법 제정안’의 철회를 촉구하는 릴레이 1인 시위에 나섰다.서울지방세무사회는 해당 법안의 심사를 담당하는 국회 정무위원회 법안심사제1소위원회 소속 더불어민주당 박민규 의원과 국민의힘 김재섭·신동욱·조정훈 의원의 지역구를 관할하고 있다.공인회계사 출신인 더불어민주당 유동수 의원이 발의한 공인회계사법 개정안에 대해 한국세무사회는 공인회계사에게 세무전문가의 지위를 부여하고 회계 인증업무를 독점하도록 하는 한편, 세무사의",
-          "published": "2026-11-25 17:55:50",
-          "source": "세정일보",
-          "published_at": "2026-11-25T08:55:50+00:00",
-          "published_kst": "2026-11-25 17:55",
-          "is_dated": true,
-          "matched": [
-            "개정안"
-          ],
           "score": 30,
           "level": "하",
           "level_hint": "참고",
@@ -921,7 +778,24 @@
           "demoted": [
             "출신"
           ],
-          "rank": 24
+          "rank": 19
+        },
+        {
+          "title": "野 수도권 주거포럼 “종부세는 이념세”…조세소위에 의견서 전달 - Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMS1VcTJFdVgzbENuS1FmNTctcUN3bEd4SWlaUlBFcVZHTkluekx6RU50RC1GZUwyZDIxdzVLQUk5bm00dkNqX2ktWU9IX0RwNS1tSURUQzZ1SHAtZFF5MFkwOEpqMFNlc2M4UmVXenZRLURkN0FqUTZQVWZaUEl5RVpmNUEtRGY0WThFelJURdIBowFBVV95cUxOdkVtaUpxX1JUcDJySk1IRml3Rng5OEh0Y1g0WDZrZnF1NE5iOWdaY1M5eW9ESE5jejR6MUplcGVUM1dwOFY4cDRrUlRndnFoTE5ZSjQ4VG1BWkN2VHk4eE1NMWNGOGdzWmpUY1lSZjJWUkRxTWNXRnZGY2cwRG5lSXRZa3ZVX181RHlZYUpmM3Z0aHpCaldLWFlJdUZoN0g4Q2o0?oc=5",
+          "summary": "野 수도권 주거포럼 “종부세는 이념세”…조세소위에 의견서 전달 Chosunbiz",
+          "published": "Wed, 25 Nov 2026 04:52:00 GMT",
+          "source": "세법개정안",
+          "published_at": "2026-11-25T04:52:00+00:00",
+          "published_kst": "2026-11-25 13:52",
+          "is_dated": true,
+          "matched": [],
+          "score": 28,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 20
         },
         {
           "title": "자사주 매각 시점이 가른 법인세…올해 판 기업만 세금 부담하나 - https://www.thedailyeconomy.kr/",
@@ -938,7 +812,41 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 25
+          "rank": 21
+        },
+        {
+          "title": "자사주 올해 팔면 과세, 내년 비과세…형평성 논란 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZXzBuMUZ6UDlqcUoyZXNiY0lYUDNNcXNoYkRlcEFyZThKSlZlZTEyc011Q0dLUGxrN1FDU1RqZG1LV0dpN0ZNT1RfcTNhYkNraUtEajVHRDRvbTBwaGR4M25BMW9wUm14?oc=5",
+          "summary": "자사주 올해 팔면 과세, 내년 비과세…형평성 논란 TradingView",
+          "published": "Tue, 24 Nov 2026 09:08:38 GMT",
+          "source": "법인세법 개정",
+          "published_at": "2026-11-24T09:08:38+00:00",
+          "published_kst": "2026-11-24 18:08",
+          "is_dated": true,
+          "matched": [],
+          "score": 28,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 22
+        },
+        {
+          "title": "이건태, 도시철도건설용역 부가세 영세율 2030년까지 4년 연장 추진 - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZWTlVSC00V2Z1US11MnozYzQ2Q3c4X0pOQzdPLVVXck82dUFzcnJQTGFxWnd2WmJwS2JoVjZrLWFZNUt3SWo4Q2FnQkRwQ2dlMlQxUFFRSFY4dU9IcnhLMWlMUVBBd2RpQ05mdg?oc=5",
+          "summary": "이건태, 도시철도건설용역 부가세 영세율 2030년까지 4년 연장 추진 세정일보",
+          "published": "Tue, 24 Nov 2026 06:05:12 GMT",
+          "source": "조특법 개정",
+          "published_at": "2026-11-24T06:05:12+00:00",
+          "published_kst": "2026-11-24 15:05",
+          "is_dated": true,
+          "matched": [],
+          "score": 28,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 23
         },
         {
           "title": "\"한 달 차이로 수억원 날릴 판\"…자사주 매각 기업들 '초비상' - 한국경제",
@@ -955,7 +863,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 26
+          "rank": 24
         },
         {
           "title": "野 원내모임 \"李정부, 거주 여부 따른 세제 차별 폐지해야\" - 노컷뉴스",
@@ -972,16 +880,56 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
+          "rank": 25
+        },
+        {
+          "title": "이종탁 서울세무사회장, 국회 앞 1인 시위…“회계사 이해충돌 입법 철회하라”",
+          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61254",
+          "summary": "이종탁 서울지방세무사회장이 25일 국회 정문 앞에서 공인회계사 출신 국회의원들이 발의한 ‘공인회계사법 개정안’과 ‘회계기본법 제정안’의 철회를 촉구하는 릴레이 1인 시위에 나섰다.서울지방세무사회는 해당 법안의 심사를 담당하는 국회 정무위원회 법안심사제1소위원회 소속 더불어민주당 박민규 의원과 국민의힘 김재섭·신동욱·조정훈 의원의 지역구를 관할하고 있다.공인회계사 출신인 더불어민주당 유동수 의원이 발의한 공인회계사법 개정안에 대해 한국세무사회는 공인회계사에게 세무전문가의 지위를 부여하고 회계 인증업무를 독점하도록 하는 한편, 세무사의",
+          "published": "2026-11-25 17:55:50",
+          "source": "세정일보",
+          "published_at": "2026-11-25T08:55:50+00:00",
+          "published_kst": "2026-11-25 17:55",
+          "is_dated": true,
+          "matched": [
+            "개정안"
+          ],
+          "score": 25,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [
+            "개정안"
+          ],
+          "demoted": [
+            "출신"
+          ],
+          "rank": 26
+        },
+        {
+          "title": "\"법 지키고 싶은데 방법 모르겠다\"…개정 세법 앞 해외 선교 현장 고민들 - 뉴스앤조이",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hU3p2LTdMRW9YcTVfbkxPV1BnUlJORUt6V0ZySFFtT1dJUXBZbGFwbkNCVGJIbGNMc2NvX2h1b3VTYzlCcWFMamo5Rk9iNFRGQ2VvSThsS05MSFktV05ma0U1LU5LOVFRSWVMUlp3?oc=5",
+          "summary": "\"법 지키고 싶은데 방법 모르겠다\"…개정 세법 앞 해외 선교 현장 고민들 뉴스앤조이",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "source": "시행령 개정",
+          "published_at": "2026-11-20T08:00:00+00:00",
+          "published_kst": "2026-11-20 17:00",
+          "is_dated": true,
+          "matched": [],
+          "score": 25,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
           "rank": 27
         },
         {
-          "title": "자사주 팔아 남겨도 법인세 안 낸다… 손실 비용처리도 폐지 - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaUx0ZUQyMUs4UUNLblNEWnJlZHc5UXZUR2hFc3NkUjZ1dDRzR05NSTgxLU9xMVFXb2UwS2xGYUZ3NHlxX3dxOWtNMlB4Ym85bC11Xy1obGc0WEZRRXR4My1kNC1NZHdSNUVfeFIxWW43anh4WS1OeXJ4NkdFTWllLTdWNkXSAZgBQVVfeXFMT0gwQTh3dHZkc3l3bkdJNXVMZnZGLVRtRFF4dmJrUElLeERUTm83dms2NW1sOFZsN1Zrb215YlhkOGNBazZpOGRSNWVQcUhnVUJFanlNaWpwUUY4RktmVnhISUtwaWdCWUY3OW5LTy1JLUVwS244R25tWDNnUzhIc0xUSlpDd2l5ZENGQmNDcnEwYkFoSlhHdTc?oc=5",
-          "summary": "자사주 팔아 남겨도 법인세 안 낸다… 손실 비용처리도 폐지 Chosunbiz",
-          "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+          "title": "개정세법 시행 9개월째…해외 선교비 집행 여전히 난항 - 데일리굿뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1emkxOHpzV3EtX2VSUjRrSFdqMmlmNjFCcDBzNDZ0dGp0OU1yN19TNV9nTXdvdTRncWhITllrQ3NvbTNpTFFISWx3UFVWdEliWEtEMlo5MmRnMkFfTmMwaVc5MFBFc2JvdUlIZtIBcEFVX3lxTFBFUVlyVzQ5YVVaOE9MWVk3TEdTbEY1TnlZMEFsX2xQUEMxdFhOMFhaQV80aFVHRU1WcVRZNjBKWkxfWEhZTUs0MzNrS0ltTndUaHFnWkNwQVlzWDlKbUhfX3hQWTMzczBNT2xBcVYwdHc?oc=5",
+          "summary": "개정세법 시행 9개월째…해외 선교비 집행 여전히 난항 데일리굿뉴스",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "source": "법인세법 개정",
-          "published_at": "2026-11-15T08:00:00+00:00",
-          "published_kst": "2026-11-15 17:00",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "published_kst": "2026-11-19 17:00",
           "is_dated": true,
           "matched": [],
           "score": 25,
@@ -992,33 +940,67 @@
           "rank": 28
         },
         {
-          "title": "[안덕수 청문회] 아파트 비거주 논란에 “자녀 학업 정리되면 조속히 입주…이유 불문 죄송스럽다”",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61297",
-          "summary": "26일 국회에서 열린 안덕수 국세청장 후보자에 대한 국회 재경위의 인사청문회에서는 후보자의 ‘이문동 아파트 비거주 논란’에 대한 여·야간 투기여부를 놓고 설전이 오갔다.안덕수 후보자를 옹호한 더불어민주당 문진석 의원은 “정부 세제개편안은 거주에 방점을 두고 있다. 배우자 보유 이문동 아파트 얘기를 안 할 수가 없다”며 운을 뗐다.이어 “들여다보면 크게 문제가 없어 보이기는 한다. 다만, 일각에서 투기 혐의가 있다는 지적을 하기 때문에 해명할 필요가 있어 보인다”며 답변을 요구했다.이에 안덕수 후보자는 ”국외훈련으로 2년 동안 2개국",
-          "published": "2026-11-26 13:04:09",
-          "source": "세정일보",
-          "published_at": "2026-11-26T04:04:09+00:00",
-          "published_kst": "2026-11-26 13:04",
+          "title": "개정 세법에 해외 선교비 집행 혼란… “현장 맞는 기준 필요” - 기독일보",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQ2o5Q1V5bGgwb05CdkRaQnVmMkFSaWszcUt6NXg2TVl1ci1fc1doMnBEZXpuSHFlOF8wN3g2N3VFeUZBT2dfa0xlYmNmei1adXhkZm1jY9IBXEFVX3lxTE9VNUNaYzZQeXJYR0RRbVlDcjFYZTFla0hOX0VJbmxubzFYTkRFSF9FUDlEQmtFMG11azZoV0UtNEJpOC1ncGdGcFdiZzFHNXNoRHc4YkpmLWJhcUli?oc=5",
+          "summary": "개정 세법에 해외 선교비 집행 혼란… “현장 맞는 기준 필요” 기독일보",
+          "published": "Thu, 19 Nov 2026 07:07:02 GMT",
+          "source": "시행령 개정",
+          "published_at": "2026-11-19T07:07:02+00:00",
+          "published_kst": "2026-11-19 16:07",
           "is_dated": true,
-          "matched": [
-            "세제개편"
-          ],
-          "score": 13,
+          "matched": [],
+          "score": 25,
           "level": "하",
           "level_hint": "참고",
           "reasons": [],
-          "demoted": [
-            "인사"
-          ],
+          "demoted": [],
           "rank": 29
+        },
+        {
+          "title": "주철현 의원, 임업인 세 부담 완화 위한 세법 3건 발의 - 매일일보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCWFBscDZNY2R3VHprNVVDcXhrS09xTHowQVJsb3ZTRm9aSURjYW5xTFcxVW5KbTdPejk2Q2FSQ3pzd2NrcWVBTDRJbTdWc0pfNEQ2OU5FRDFVbHFXc0c4OHdUWXU?oc=5",
+          "summary": "주철현 의원, 임업인 세 부담 완화 위한 세법 3건 발의 매일일보",
+          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "source": "조특법 개정",
+          "published_at": "2026-11-17T08:00:00+00:00",
+          "published_kst": "2026-11-17 17:00",
+          "is_dated": true,
+          "matched": [],
+          "score": 25,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 30
         }
       ]
     },
     {
       "id": "audit",
       "label": "대기업 세무조사 동향",
-      "total": 14,
+      "total": 15,
       "items": [
+        {
+          "title": "[단독] ‘5000억 추징 위기’ 농협중앙회, 불복해도 승산 가능성 희박…4년 전 유사 쟁점 대법원 패소 - 필드뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53V3hBelhvemlKRnQ1NkdYcko0bV9oanUzZS1aOEZsNXUtY0NCdEFPdU1Dc3llS1FzTkxHYWdDTU1GWmVmZXdUUXMtRlViNzFreldHaEdvM041OWh5d2hkNE9ZZW9MbHRX0gFsQVVfeXFMTzYwNVlXNGhqaDBMOF9PakVVTHU0QlowYnJhMkZvbGZmOWFXZkluYTJnamdBMmZrWF9fNnFnZkdHY2Z1TS02VGtaX2oweXM0a3hGVjQyT0h4M3NJZDdScjYxRUVjeHFWQVduUld6?oc=5",
+          "summary": "[단독] ‘5000억 추징 위기’ 농협중앙회, 불복해도 승산 가능성 희박…4년 전 유사 쟁점 대법원 패소 필드뉴스",
+          "published": "Thu, 26 Nov 2026 02:53:15 GMT",
+          "source": "추징",
+          "published_at": "2026-11-26T02:53:15+00:00",
+          "published_kst": "2026-11-26 11:53",
+          "is_dated": true,
+          "matched": [],
+          "score": 100,
+          "level": "상",
+          "level_hint": "우선 확인",
+          "reasons": [
+            "대법원",
+            "추징",
+            "패소"
+          ],
+          "demoted": [],
+          "rank": 1
+        },
         {
           "title": "‘조사4국 세무조사’ 후폭풍…농협중앙회 수천억대 세금 추징 위기 - 세정일보",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aZkZ3dFBfMnBtUklyRXY1cUVKY2FzUUsxQVhpTEVMbFFnc1p3VmpfZGpadXNKczBMeG9ZZk9wRkN5ZUQ1eVk3QmdXNm1iQlZ4ZlZSSy0wZ1o2ZmcyMlRwMUFZdkRKMXJzcVVvcQ?oc=5",
@@ -1029,7 +1011,7 @@
           "published_kst": "2026-11-25 14:57",
           "is_dated": true,
           "matched": [],
-          "score": 82,
+          "score": 77,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
@@ -1037,7 +1019,7 @@
             "조사4국"
           ],
           "demoted": [],
-          "rank": 1
+          "rank": 2
         },
         {
           "title": "국세청 2025 법인세 신고내용 확인 추징세액 1971억…서울청 26% - Daily NTN",
@@ -1049,15 +1031,14 @@
           "published_kst": "2026-11-27 11:18",
           "is_dated": true,
           "matched": [],
-          "score": 67,
+          "score": 60,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
-            "추징",
-            "24시간 내"
+            "추징"
           ],
           "demoted": [],
-          "rank": 2
+          "rank": 3
         },
         {
           "title": "[단독]“세무조사로 5000억 추징”…국세청 vs 농협중앙회, 막판 신경전 ‘팽팽’ - 이데일리",
@@ -1069,14 +1050,14 @@
           "published_kst": "2026-11-25 10:41",
           "is_dated": true,
           "matched": [],
-          "score": 60,
-          "level": "상",
-          "level_hint": "우선 확인",
+          "score": 55,
+          "level": "중",
+          "level_hint": "확인 권장",
           "reasons": [
             "추징"
           ],
           "demoted": [],
-          "rank": 3
+          "rank": 4
         },
         {
           "title": "[안덕수 청문회] “청와대 하명조사 안하겠다 약속하라”…안, “국민을 위한 국세청장 되겠다”",
@@ -1100,7 +1081,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 4
+          "rank": 5
         },
         {
           "title": "[안덕수 청문회] 윤후덕 “세무조사 연장 남용 막고 비정기 조사 축소하라”",
@@ -1124,7 +1105,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 5
+          "rank": 6
         },
         {
           "title": "배당이냐, 이자냐…국세청·농협중앙회 '추가 이자' 과세 충돌 - 마켓인",
@@ -1141,7 +1122,7 @@
           "level_hint": "확인 권장",
           "reasons": [],
           "demoted": [],
-          "rank": 6
+          "rank": 7
         },
         {
           "title": "농협 5000억 稅폭탄 예고 - 이데일리",
@@ -1158,7 +1139,30 @@
           "level_hint": "확인 권장",
           "reasons": [],
           "demoted": [],
-          "rank": 7
+          "rank": 8
+        },
+        {
+          "title": "임이자 의원, “농협중앙회 세무조사, 지역 농축산인 피해 우려”",
+          "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000564",
+          "summary": "국회 재정경제기획위원회 임이자 의원(국민의힘 정책위의장)은 26일 안덕수 국세청장 후보자 인사청문회에서 농협중앙회 세무조사에 따른 지역 농축협의 경영 악화와 조합원인 농업인과 축산인의 피해 가능성을 지적하고, 국세청 차원의 적극적인 설명과 소통을 촉구했다.현재 서울지방국세청은 농협중앙회에 대한 비정기 세무조사를 진행 중이다. 핵심 쟁점은 농협중앙회가 지역 농축협의 예치금을 운용하고 지급해 온 ‘추가이자’를 비용이 아닌 배당으로 보아 과세할 수 있는지 여부다.농촌 경기 침체로 지역 농축협의 경영 여건은 갈수록 악화되고 있다. 전국 적",
+          "published": "2026-11-27 10:02:50",
+          "source": "일간NTN",
+          "published_at": "2026-11-27T01:02:50+00:00",
+          "published_kst": "2026-11-27 10:02",
+          "is_dated": true,
+          "matched": [
+            "세무조사"
+          ],
+          "score": 33,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [
+            "서울지방국세청"
+          ],
+          "demoted": [
+            "인사"
+          ],
+          "rank": 9
         },
         {
           "title": "[단독] 국세청, CJ CGV 세무조사…‘TRS·그룹 이슈’ 예의주시 - ① - 필드뉴스",
@@ -1175,7 +1179,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 8
+          "rank": 10
         },
         {
           "title": "[안덕수 청문회] 안덕수, “직원들 과세정보 유출 시 상응하는 제재”",
@@ -1197,29 +1201,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 9
-        },
-        {
-          "title": "[안덕수 청문회] “세무조사는 시그널…성실신고 담보위해 메시지를 국민께 전하는게 주 목적”",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61301",
-          "summary": "26일 국회에서 열린 안덕수 국세청장 후보자에 대한 국회 재경위의 인사청문회에서는 국세청이 세무조사를 남용하고 있다는 논란이 도마에 올랐다.이날 국민의힘 윤영석 의원은 “대통령이 SNS나 국무회의에서 각종 물가, 부동산 이런 발언을 하면 국세청이 닦달같이 달려들어 세무조사를 한다. 즉각적으로 세무조사를 하는 것이 지속이 되고 있다”고 지적했다.이어 “물가에 관한 기획조사도 2022년부터 2025년까지 3년간 한 4회 정도밖에 없었는데, 현 정부 1년 만에 5회, 180개 업체로 증가를 했다”며 “정기조사 2000건 중 거의 한 80",
-          "published": "2026-11-26 13:43:12",
-          "source": "세정일보",
-          "published_at": "2026-11-26T04:43:12+00:00",
-          "published_kst": "2026-11-26 13:43",
-          "is_dated": true,
-          "matched": [
-            "세무조사",
-            "정기조사"
-          ],
-          "score": 18,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [
-            "인사"
-          ],
-          "rank": 10
+          "rank": 11
         },
         {
           "title": "[안덕수 청문회] “임광현 비서실장하고 내통할 거면 국세청장 그만두세요”",
@@ -1240,7 +1222,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 11
+          "rank": 12
         },
         {
           "title": "[안덕수 청문회] 이종욱, “세무조사 남용 공로로 국세청장 후보 올랐나”",
@@ -1262,7 +1244,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 12
+          "rank": 13
         },
         {
           "title": "안덕수 후보자 “주식·부동산 탈세 조사 강화…성실납세자 세무조사 부담은 줄인다”",
@@ -1284,28 +1266,26 @@
           "demoted": [
             "인사"
           ],
-          "rank": 13
+          "rank": 14
         },
         {
-          "title": "국세청 ‘AI 대전환’에 1678억원 투입…안덕수 “AI 탈루 분석, 세무조사 선정에 활용”",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61279",
-          "summary": "국세청이 내년부터 3년간 약 1678억원을 투입해 국세행정 전반에 인공지능(AI)을 도입하는 ‘AI 대전환’에 본격 착수한다. 안덕수 국세청장 후보자는 납세 상담 편의를 넘어 AI의 탈루 혐의 분석 결과를 세무조사 대상 선정에까지 적극 활용하겠다는 구상을 밝혔다.25일 국회 재정경제기획위원회 소속 여야 의원들이 안 후보자로부터 제출받은 인사청문회 서면질의 답변서에 따르면, 국세청은 지난해 12월 수립한 정보화전략계획(ISP)을 통해 `27~`29년 3개년 AI 시스템 구축 사업비로 약 1678억원을 산출했다. 국세청은 내년부터 정보",
-          "published": "2026-11-26 08:02:37",
-          "source": "세정일보",
-          "published_at": "2026-11-25T23:02:37+00:00",
-          "published_kst": "2026-11-26 08:02",
+          "title": "\"초기 소명 중요\" 전종희 세무법인 사계절 세무사가 알려주는 세무조사 대응법 - 한국세정신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KQXdYZVdweTY0TGlQaEhpelZqeHQwREdTS2tULTR2cmhkY1hDejVSbHFWbFdFRU9yaHdRVTMyM1RTVUVqZWk1Vk43UWtZSWJpUVdxX3k1X0VMTUJnSVJ3SXhOSnc?oc=5",
+          "summary": "\"초기 소명 중요\" 전종희 세무법인 사계절 세무사가 알려주는 세무조사 대응법 한국세정신문",
+          "published": "Thu, 26 Nov 2026 01:46:01 GMT",
+          "source": "서울지방국세청 조사국",
+          "published_at": "2026-11-26T01:46:01+00:00",
+          "published_kst": "2026-11-26 10:46",
           "is_dated": true,
-          "matched": [
-            "세무조사"
-          ],
-          "score": 18,
+          "matched": [],
+          "score": 16,
           "level": "하",
           "level_hint": "참고",
           "reasons": [],
           "demoted": [
-            "인사"
+            "세무법인"
           ],
-          "rank": 14
+          "rank": 15
         }
       ]
     },
@@ -1314,26 +1294,6 @@
       "label": "조세불복 · 판례",
       "total": 12,
       "items": [
-        {
-          "title": "[보도자료] 조세심판원 '26년 3분기 주요 심판결정 공개 - 서울Pn",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiczF0Sy1YY2xpdzQtLUU0djVmSnl4NnV6bEFyN2wxRmo3SHVLSU9Tc0FvdWpFVHI3MDJwd3NwanNSd0VNR3RQYUt5RkpuN1dfZ2N6Q2ZQUHpqY1AwYm9xN0N3?oc=5",
-          "summary": "[보도자료] 조세심판원 '26년 3분기 주요 심판결정 공개 서울Pn",
-          "published": "Fri, 27 Nov 2026 06:25:16 GMT",
-          "source": "조세심판원",
-          "published_at": "2026-11-27T06:25:16+00:00",
-          "published_kst": "2026-11-27 15:25",
-          "is_dated": true,
-          "matched": [],
-          "score": 61,
-          "level": "상",
-          "level_hint": "우선 확인",
-          "reasons": [
-            "조세심판원",
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 1
-        },
         {
           "title": "전입신고 111일 걸려도 취득세 감면 지킬 수 있나…조세심판원 3분기 결정 3건 문답 - 사례뉴스",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Va2JoZ3R3WEpvaXJjTVdtcEg5UWNOeUxSRFd1S3BPakhicGt0Q3BNMC13NTFrX3pGc3F1MkwxMTJndlEyUU11VHZCYlBVYVFURVNUeGg5LXFoQU5ucEhwMEh5a2FPN1JIaTNjZ1hsQdIBb0FVX3lxTE5Va2JoZ3R3WEpvaXJjTVdtcEg5UWNOeUxSRFd1S3BPakhicGt0Q3BNMC13NTFrX3pGc3F1MkwxMTJndlEyUU11VHZCYlBVYVFURVNUeGg5LXFoQU5ucEhwMEh5a2FPN1JIaTNjZ1hsQQ?oc=5",
@@ -1352,7 +1312,7 @@
             "감면"
           ],
           "demoted": [],
-          "rank": 2
+          "rank": 1
         },
         {
           "title": "조세심판원 “종부세 신고기한 전 다른 상속인 명의로 등기했다면 종부세 부과 위법” - 세정일보",
@@ -1364,34 +1324,34 @@
           "published_kst": "2026-11-21 07:46",
           "is_dated": true,
           "matched": [],
-          "score": 61,
-          "level": "상",
-          "level_hint": "우선 확인",
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
           "reasons": [
             "조세심판원",
             "신고기한"
           ],
           "demoted": [],
-          "rank": 3
+          "rank": 2
         },
         {
-          "title": "아워홈 전 오너일가, 1300억대 세금 추징 통보…차명계좌·편법 상속 의혹 - 산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5scjdnZk1ZYlN0VkJOUkVPMGRDeGxiN05CamhXQ185UHY0ZU12ZkI2eHFIWU1kVFp4a1BqeENIazYxUkk0ekNQR3lydTYtVmI3dEhJMEE5UDBMTW51VUlSZE4ydnM2dzhkUUxMdE5uSFTSAXRBVV95cUxQSjNGNExrRjNrLUdkVWl3YlZpMFBLSHN4RFBtZENkbW5YQTJxMzNUTGlZOUltTU5KUHlJTHppZ2JueTgyOUlRTkhaeXVWb3BvS1Z1S2xqaE5MdWFlS0p2dzhLQXFpd1dKT1ViY3pzQnY1TFhBaA?oc=5",
-          "summary": "아워홈 전 오너일가, 1300억대 세금 추징 통보…차명계좌·편법 상속 의혹 산경투데이",
-          "published": "Sat, 21 Nov 2026 01:52:42 GMT",
-          "source": "과세전적부심·이의신청",
-          "published_at": "2026-11-21T01:52:42+00:00",
-          "published_kst": "2026-11-21 10:52",
+          "title": "[보도자료] 조세심판원 '26년 3분기 주요 심판결정 공개 - 서울Pn",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiczF0Sy1YY2xpdzQtLUU0djVmSnl4NnV6bEFyN2wxRmo3SHVLSU9Tc0FvdWpFVHI3MDJwd3NwanNSd0VNR3RQYUt5RkpuN1dfZ2N6Q2ZQUHpqY1AwYm9xN0N3?oc=5",
+          "summary": "[보도자료] 조세심판원 '26년 3분기 주요 심판결정 공개 서울Pn",
+          "published": "Fri, 27 Nov 2026 06:25:16 GMT",
+          "source": "조세심판원",
+          "published_at": "2026-11-27T06:25:16+00:00",
+          "published_kst": "2026-11-27 15:25",
           "is_dated": true,
           "matched": [],
-          "score": 53,
+          "score": 54,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
-            "추징"
+            "조세심판원"
           ],
           "demoted": [],
-          "rank": 4
+          "rank": 3
         },
         {
           "title": "조세심판원 \"재산세 납부 의무자가 반드시 종부세 납세의무자는 아냐\" - 한국세정신문",
@@ -1410,7 +1370,7 @@
             "조세심판원"
           ],
           "demoted": [],
-          "rank": 5
+          "rank": 4
         },
         {
           "title": "빗썸 국세청 상대 세금 취소 소송 일부 승소, 법원 \"218억 과세 취소\" - 비즈니스포스트",
@@ -1429,7 +1389,7 @@
             "승소"
           ],
           "demoted": [],
-          "rank": 6
+          "rank": 5
         },
         {
           "title": "빗썸, 379억 세금 소송 일부 승소…법원 \"218억 과세처분 취소\" - Daily NTN",
@@ -1448,16 +1408,16 @@
             "승소"
           ],
           "demoted": [],
-          "rank": 7
+          "rank": 6
         },
         {
           "title": "조세심판원, ‘심판업무 혁신성과 공개하겠다’…12월 말 사상 첫 ‘대국민 보고회’ 개최 - 세정일보",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91VE5jWkpob1ZKVUIwU0dUQnJKSFcyaEZmaXZmdDdBenM2Nk5aaW00WmxMSWp6VnE4MFI3aDFHV0pvc05Hdy13NGlhQnJNRFpfTVZFN3lDUGdsck9ITTNVQmN0RGl0OGlLdWVvOA?oc=5",
           "summary": "조세심판원, ‘심판업무 혁신성과 공개하겠다’…12월 말 사상 첫 ‘대국민 보고회’ 개최 세정일보",
-          "published": "Wed, 18 Nov 2026 23:15:42 GMT",
+          "published": "Thu, 19 Nov 2026 08:00:00 GMT",
           "source": "조세심판원",
-          "published_at": "2026-11-18T23:15:42+00:00",
-          "published_kst": "2026-11-19 08:15",
+          "published_at": "2026-11-19T08:00:00+00:00",
+          "published_kst": "2026-11-19 17:00",
           "is_dated": true,
           "matched": [],
           "score": 46,
@@ -1467,7 +1427,7 @@
             "조세심판원"
           ],
           "demoted": [],
-          "rank": 8
+          "rank": 7
         },
         {
           "title": "중국 리그서 뛰는 유명 롤 프로게이머, 35억 세금 '쾅' [과세전적부심] - 조세일보",
@@ -1479,14 +1439,12 @@
           "published_kst": "2026-11-27 10:09",
           "is_dated": true,
           "matched": [],
-          "score": 43,
+          "score": 36,
           "level": "중",
           "level_hint": "확인 권장",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [],
-          "rank": 9
+          "rank": 8
         },
         {
           "title": "③회사 돈으로 경영권 방어?… 세금문제는? [고려아연 주총 판결 분석] - 조세일보",
@@ -1500,9 +1458,26 @@
           "matched": [
             "판결"
           ],
-          "score": 36,
-          "level": "중",
-          "level_hint": "확인 권장",
+          "score": 31,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 9
+        },
+        {
+          "title": "[판결] “미국領 괌, 세금은 美와 따로 계산” - 법률신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LTUxsVlhWY3dobU8xVjFMSVNFNlc5TTlUTERxZVpTUEo0N3FfRUFING5oR096NTBUd2J0S1hTWmFITncyLXdqcy04ajdod0k5ODFxNGF5cnNxbS1JLWZYMnZaeURUaGFiOVlZbDZR0gFyQVVfeXFMT3FEVjJDOHZwQlhvTC05SG8yVUgtRGJRTU1QZkFHVDRMMjZkZlFVTU94UjM1MUViNnhBVHROUE9nTzBZeU50N216aXRKRm9rVC1rQ3ljRXVEVFlkd2JLM3BrM1dtTDJoT0M3ZUxnUGpzSVln?oc=5",
+          "summary": "[판결] “미국領 괌, 세금은 美와 따로 계산” 법률신문",
+          "published": "Tue, 24 Nov 2026 21:05:00 GMT",
+          "source": "대법원 조세판결",
+          "published_at": "2026-11-24T21:05:00+00:00",
+          "published_kst": "2026-11-25 06:05",
+          "is_dated": true,
+          "matched": [],
+          "score": 31,
+          "level": "하",
+          "level_hint": "참고",
           "reasons": [],
           "demoted": [],
           "rank": 10
@@ -1548,46 +1523,8 @@
     {
       "id": "intl",
       "label": "국제조세 · 이전가격",
-      "total": 3,
+      "total": 1,
       "items": [
-        {
-          "title": "[조세조약] 중국 조세조약 원천세 환급 - 브런치",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FbnVCVC1RY0ZZRVlhaTlCQmdnNjZVV2xwRjFEWkRtZGtvWHdJS2c3dHluNlhmaE0zY1czeDcyU0RuY1ZENV80QVlXNUE?oc=5",
-          "summary": "[조세조약] 중국 조세조약 원천세 환급 브런치",
-          "published": "Wed, 25 Nov 2026 18:50:57 GMT",
-          "source": "원천징수·조세조약",
-          "published_at": "2026-11-25T18:50:57+00:00",
-          "published_kst": "2026-11-26 03:50",
-          "is_dated": true,
-          "matched": [],
-          "score": 45,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "환급"
-          ],
-          "demoted": [],
-          "rank": 1
-        },
-        {
-          "title": "국제조세조정에 관한 법률 : 네이버 블로그 - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mR0d3cHd0MEFGYmpYV2F0Mnd5MDBjWnYtTGl5bHFZN0hwdjFjTlhZMldNNzRydDg0bFFj?oc=5",
-          "summary": "국제조세조정에 관한 법률 : 네이버 블로그 Howl.Link",
-          "published": "Thu, 26 Nov 2026 21:38:58 GMT",
-          "source": "국제조세",
-          "published_at": "2026-11-26T21:38:58+00:00",
-          "published_kst": "2026-11-27 06:38",
-          "is_dated": true,
-          "matched": [],
-          "score": 37,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 2
-        },
         {
           "title": "한국세무학회, 내달 4일 조세 관련 6개 학회 연합학술대회 개최",
           "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000579",
@@ -1600,23 +1537,21 @@
           "matched": [
             "국제조세"
           ],
-          "score": 7,
+          "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "후원"
           ],
-          "rank": 3
+          "rank": 1
         }
       ]
     },
     {
       "id": "group",
       "label": "그룹 · 계열사 · 업종",
-      "total": 5,
+      "total": 6,
       "items": [
         {
           "title": "대구지방세무사회, 네 번째 세무전문가 지방세 포럼 개최",
@@ -1630,15 +1565,52 @@
           "matched": [
             "특수관계"
           ],
-          "score": 70,
+          "score": 63,
           "level": "상",
           "level_hint": "우선 확인",
           "reasons": [
-            "특수관계",
-            "24시간 내"
+            "특수관계"
           ],
           "demoted": [],
           "rank": 1
+        },
+        {
+          "title": "최태원, 노소영에 9440억 준다는데…받는 사람 세금은 ‘0원’? - 데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02ai1rNFgzWGJmVWxQMXF5dVZHbjZsYXJMaW04TV8zY2U2SVltYTZEdWY5Mmk4QnhwbTFqLVNYWVl5a0NKRWF5U2d5QTd5LVlDWjBwbkMyZTVJNDluU0FhdUI4MkJncGtkWXNOVw?oc=5",
+          "summary": "최태원, 노소영에 9440억 준다는데…받는 사람 세금은 ‘0원’? 데일리25",
+          "published": "Tue, 24 Nov 2026 19:50:45 GMT",
+          "source": "SK그룹 세무",
+          "published_at": "2026-11-24T19:50:45+00:00",
+          "published_kst": "2026-11-25 04:50",
+          "is_dated": true,
+          "matched": [],
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "최태원"
+          ],
+          "demoted": [],
+          "rank": 2
+        },
+        {
+          "title": "최태원 SK 회장, 노소영 관장에 9440억 재산분할금 지급한다...그런데 세금은 0원? - Queen 이코노미퀸",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPZ05Nem9DempWMUFzbDJkV0xaYkdxYmNJd3F4cUE5T3VCOF9SNmFiS0tKNWpaR0ktR2JpYUJNR0xEenM2SjF4U3BZbmFDdFF4REpWcnhFSDd3elU3WXhwZWtyZV83Ny04M3c?oc=5",
+          "summary": "최태원 SK 회장, 노소영 관장에 9440억 재산분할금 지급한다...그런데 세금은 0원? Queen 이코노미퀸",
+          "published": "Tue, 24 Nov 2026 08:15:19 GMT",
+          "source": "SK그룹 세무",
+          "published_at": "2026-11-24T08:15:19+00:00",
+          "published_kst": "2026-11-24 17:15",
+          "is_dated": true,
+          "matched": [],
+          "score": 58,
+          "level": "중",
+          "level_hint": "확인 권장",
+          "reasons": [
+            "최태원"
+          ],
+          "demoted": [],
+          "rank": 3
         },
         {
           "title": "[자본거래 판례분석] 인적분할에 따른 감소된 주식의 취득금액 계산방법에 관한 세법상 쟁점 ①",
@@ -1652,14 +1624,12 @@
           "matched": [
             "인적분할"
           ],
-          "score": 55,
+          "score": 48,
           "level": "중",
           "level_hint": "확인 권장",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [],
-          "rank": 2
+          "rank": 4
         },
         {
           "title": "'세기의 이혼' 9440억 받는 노소영, 세금은 0원 - 이데일리",
@@ -1676,7 +1646,7 @@
           "level_hint": "확인 권장",
           "reasons": [],
           "demoted": [],
-          "rank": 3
+          "rank": 5
         },
         {
           "title": "'세기의 이혼' 9440억 원 받는 노소영, 세금은 '0원'…이유는? - 뉴스1",
@@ -1693,81 +1663,61 @@
           "level_hint": "확인 권장",
           "reasons": [],
           "demoted": [],
-          "rank": 4
-        },
-        {
-          "title": "\"소프트뱅크 손정의, 한때 SK하이닉스 1조달러 인수안 검토\" - 조세금융신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FaXRXVExEWU1FSDZwRXp3Y08yWTZjR0dJVTFVNm8wM2lGMXUyVW54bWM5c3pTbTk0WlZnVktQRUpiR0pKMHZmX2hDakltS1RyUFZzZER2YmxOUm00NGhvVTF1cw?oc=5",
-          "summary": "\"소프트뱅크 손정의, 한때 SK하이닉스 1조달러 인수안 검토\" 조세금융신문",
-          "published": "Sat, 21 Nov 2026 04:08:11 GMT",
-          "source": "조세금융신문",
-          "published_at": "2026-11-21T04:08:11+00:00",
-          "published_kst": "2026-11-21 13:08",
-          "is_dated": true,
-          "matched": [
-            "sk하이닉스"
-          ],
-          "score": 43,
-          "level": "중",
-          "level_hint": "확인 권장",
-          "reasons": [],
-          "demoted": [],
-          "rank": 5
+          "rank": 6
         }
       ]
     },
     {
       "id": "official",
       "label": "국세청 · 기재부 발표",
-      "total": 58,
+      "total": 67,
       "items": [
         {
-          "title": "국세청, 김진우 전 국세공무원교육원장...본청 조사1과장 역임 뒤, 송파세무서장 등 서울청 조사4국장 역임...파란 만장(?) - 온투데이",
-          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1KQ2pMREdSdlpDSG9SS1UtZVI2bU9rVmZKWThoc0ozM1UzU2NYTTVJY1BtbE9NVW9oSEZmMkVnMF8?oc=5",
-          "summary": "국세청, 김진우 전 국세공무원교육원장...본청 조사1과장 역임 뒤, 송파세무서장 등 서울청 조사4국장 역임...파란 만장(?) 온투데이",
-          "published": "Fri, 27 Nov 2026 01:56:00 GMT",
+          "title": "국세청, 농협중앙회에 수천억 세금 추징가능성 통보…'추가이자' 놓고 이견 - SBS Biz",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OQlpHeldrTW9DUm9JS2IzbXMyT3lJLUtrOTlTZ3VDTFpwMGJHcTNVVWdxSEMtZERKc1FGNlg0bHMwaFk4QXZqbEh1cmI1X3ZYVk5N0gFYQVVfeXFMT2NGYmRLbkprei1URnEyZGc1TkQzMy11SXUzQTVMZTY2empheGVqYXNUd2FlSXdPcDZEblNUWlFyRG44SDBCeDhydXNtOEdsbUNqTWhLak0yWg?oc=5",
+          "summary": "국세청, 농협중앙회에 수천억 세금 추징가능성 통보…'추가이자' 놓고 이견 SBS Biz",
+          "published": "Wed, 25 Nov 2026 15:03:00 GMT",
           "source": "국세청 동향",
-          "published_at": "2026-11-27T01:56:00+00:00",
-          "published_kst": "2026-11-27 10:56",
+          "published_at": "2026-11-25T15:03:00+00:00",
+          "published_kst": "2026-11-26 00:03",
           "is_dated": true,
           "matched": [],
-          "score": 49,
+          "score": 42,
           "level": "중",
           "level_hint": "확인 권장",
           "reasons": [
-            "조사4국",
-            "24시간 내"
+            "추징"
           ],
           "demoted": [],
           "rank": 1
         },
         {
-          "title": "임이자 의원 \"농협중앙회 세무조사, 지역 농축산인 피해 우려\" - 한국세정신문",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VSzM4aU1hVHVQNW9jZ0h6TXRiLUZrT0JNQ2lET3pJMi1IY3JUYkcyZDlOaDM0OUVRdGV1NmFDU0VmYWQ3RGhBdjBlUzNfcmlxSUdPRVYxRXdHTU5XT21vN2FBNW4?oc=5",
-          "summary": "임이자 의원 \"농협중앙회 세무조사, 지역 농축산인 피해 우려\" 한국세정신문",
-          "published": "Fri, 27 Nov 2026 01:21:10 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T01:21:10+00:00",
-          "published_kst": "2026-11-27 10:21",
+          "title": "[뉴스클레임 사설] 환급액 44% 떼가는 세무 앱, 재경부는 감독 입법 서둘러야 - 뉴스클레임",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGanlJNTRtUVZoWlgwYnVIWEJjSC14dG03NUZTbWU3dmxpQnJ6VUp1NDd3VzFpcE9CSEN5M3o4aUVPTFZ5dTUwMzlQSnlhVDQ1V1JwSHFLNVlvajZJLUp5bmtHQzVHV1RoNVRtdFlJVTXSAXRBVV95cUxPeEhBcmRsUDdyTVQwYXBlRmFYMU53M2lUWmhiVW9laTM3T2JaMzFnT251WTRicnNLVTBjQmVlLVRhdW5yb1VuMW90cE9oWWZIa255ckpjODJhUGRHOVFTQVJMQWFDVVk5TzRsNE82TTZydDFHeA?oc=5",
+          "summary": "[뉴스클레임 사설] 환급액 44% 떼가는 세무 앱, 재경부는 감독 입법 서둘러야 뉴스클레임",
+          "published": "Wed, 25 Nov 2026 22:13:44 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-25T22:13:44+00:00",
+          "published_kst": "2026-11-26 07:13",
           "is_dated": true,
           "matched": [],
-          "score": 27,
-          "level": "하",
-          "level_hint": "참고",
+          "score": 35,
+          "level": "중",
+          "level_hint": "확인 권장",
           "reasons": [
-            "24시간 내"
+            "환급"
           ],
           "demoted": [],
           "rank": 2
         },
         {
-          "title": "임이자 의원 “농협중앙회 세무조사…농축산인 피해 우려” - 농민신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wUFlrWE13UWt6RnlXZWZ2T2h1b3Nla2FSMm1nNmh3SVBPZzhOVi1fSlJ3SHRUYU5QTFhETjAwYW5JeFc1OWJfbzY1Wmt6YXdCMUNUMXcwdkFidw?oc=5",
-          "summary": "임이자 의원 “농협중앙회 세무조사…농축산인 피해 우려” 농민신문",
-          "published": "Fri, 27 Nov 2026 01:07:00 GMT",
+          "title": "국세청, 세무사회장 선거 흑역사...영원히 씻지 못할 직능단체 국회의원 당연직(?) - 온투데이",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1tWllXS0RBYXJvd1dsV3VxaUcxbmhHZnZfaEZQWUpXYUJCWTVnZUpFeHIxWjhhbnR5NlJpMzFmTXk?oc=5",
+          "summary": "국세청, 세무사회장 선거 흑역사...영원히 씻지 못할 직능단체 국회의원 당연직(?) 온투데이",
+          "published": "Sat, 28 Nov 2026 07:41:00 GMT",
           "source": "국세청 동향",
-          "published_at": "2026-11-27T01:07:00+00:00",
-          "published_kst": "2026-11-27 10:07",
+          "published_at": "2026-11-28T07:41:00+00:00",
+          "published_kst": "2026-11-28 16:41",
           "is_dated": true,
           "matched": [],
           "score": 27,
@@ -1780,13 +1730,13 @@
           "rank": 3
         },
         {
-          "title": "국세청 홈택스 로그인 방법…온라인 세무 처리를 위한 첫걸음 - 스페셜타임스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtOUhQT09UTFBFWW9sUFRKazhrbl9qZEhHTExpc0tfWXNZdW1fbHNaRlVhd3FHZHV3cE1lNTU3WXZaTG55T2o2eDhrcmVOY2hqUC00WGp6cnZmc1VWR2dFbEJaVWJ4bmFFVnJ5c01yS3lnMDA?oc=5",
-          "summary": "국세청 홈택스 로그인 방법…온라인 세무 처리를 위한 첫걸음 스페셜타임스",
-          "published": "Fri, 27 Nov 2026 00:01:58 GMT",
+          "title": "국세청 선정 올해 우리 술은 어떤 맛?…국내산 쌀·과일 풍미 - 더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWWmZtbWliT1I5ZjZVYWF6OGMtTUE5dm1tOWZxVzRqdEFyRWtFbUcwSGVvaXA0eThsZUR1TVZNV0hsMzBZMVo2TTVTX1VCc2lPZmdJVHh0Xy1kZ9IBVEFVX3lxTE5EZWROWURiTGF6R28tWl9KdmNsT1laRVd2UzlMMk9EaXBxbkE1QVk0Tzd4cU5mclYzRmJQRGpKeWdISTBxU01OV012eVYwVnZhTUdUYw?oc=5",
+          "summary": "국세청 선정 올해 우리 술은 어떤 맛?…국내산 쌀·과일 풍미 더팩트",
+          "published": "Sat, 28 Nov 2026 03:35:30 GMT",
           "source": "국세청 동향",
-          "published_at": "2026-11-27T00:01:58+00:00",
-          "published_kst": "2026-11-27 09:01",
+          "published_at": "2026-11-28T03:35:30+00:00",
+          "published_kst": "2026-11-28 12:35",
           "is_dated": true,
           "matched": [],
           "score": 27,
@@ -1799,13 +1749,13 @@
           "rank": 4
         },
         {
-          "title": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화 - 세정일보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpOTNJYTNVaWU4WFo4RHhZQkJMcms2UXZ2ZW91ZXpEYlp3Nk5KbXBlOU16ZzYtR2hVMjJnUkpLZm0zNGx1WVN1ZW9ndkR6QU5IMHB4X2hOX19CMVhqTjRYS0sxQ1FqYmQ3cW5GdQ?oc=5",
-          "summary": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화 세정일보",
-          "published": "Thu, 26 Nov 2026 23:18:15 GMT",
+          "title": "‘종부세’ 82만명 낸다…‘300만원’ 이상땐 무이자 분납 가능, 집값 얼마? - 농민신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMa2Q0amR2aVZ0VzhUS1pXSF83RXFIZV9ESlREY2c3cEIyUmk4Z1drczNoWjBQcUlXdjY2Q3RpUkF0SU9vVFpsS0NTenM1ZkJZQ3FHWUhFVzNEQQ?oc=5",
+          "summary": "‘종부세’ 82만명 낸다…‘300만원’ 이상땐 무이자 분납 가능, 집값 얼마? 농민신문",
+          "published": "Sat, 28 Nov 2026 01:20:00 GMT",
           "source": "국세청 동향",
-          "published_at": "2026-11-26T23:18:15+00:00",
-          "published_kst": "2026-11-27 08:18",
+          "published_at": "2026-11-28T01:20:00+00:00",
+          "published_kst": "2026-11-28 10:20",
           "is_dated": true,
           "matched": [],
           "score": 27,
@@ -1818,13 +1768,13 @@
           "rank": 5
         },
         {
-          "title": "인천·대전국세청, 청원심의회 민간위원 공개 모집 - 세정일보",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uNU9CZnI4WWRRcnNQMVdVRnlJSVNHdXVialNNcmRrbWlmemc5c2dBbUwxYnJiaWFsaFh2THJiUTdCNUc1RTgxTHRfU0pqeDR4TDVBSmhDbkFYTzlQdDhjNy1RME05ejQyMkJQSQ?oc=5",
-          "summary": "인천·대전국세청, 청원심의회 민간위원 공개 모집 세정일보",
-          "published": "Thu, 26 Nov 2026 22:23:15 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-26T22:23:15+00:00",
-          "published_kst": "2026-11-27 07:23",
+          "title": "'아직 신청 안 했다면'...근로·자녀장려금 12월 1일 접수 종료 - www.ppss.kr",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FeEZPZE9yLUpKNjdFa0E2Q1dRaXJFc1c5clJreEF0QWFzV2pQY2hHZXQzTW0wcl9QazFrc1ZQSEdaVnQ3b052eU1tcE0xc0U3OWlSVDgxNHV3YVhjOFJid3pZc2M?oc=5",
+          "summary": "'아직 신청 안 했다면'...근로·자녀장려금 12월 1일 접수 종료 www.ppss.kr",
+          "published": "Sat, 28 Nov 2026 01:15:17 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-28T01:15:17+00:00",
+          "published_kst": "2026-11-28 10:15",
           "is_dated": true,
           "matched": [],
           "score": 27,
@@ -1835,6 +1785,76 @@
           ],
           "demoted": [],
           "rank": 6
+        },
+        {
+          "title": "[단독] 해외 크립토카드 ‘과세 사각지대’ 손본다…국세청, 국제공조로 결제내역 확보 추진 [크립토360] - 헤럴드경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVHNRZGtDVlo0OUlUTnoxcVdTMEhaTlJPc3RpY0JmU20xOFBrSWx4MUMwNkhSYXVzc0ZMcTBEY0thMXdleWVlOVV0T3pGcWljMXpXUkt3?oc=5",
+          "summary": "[단독] 해외 크립토카드 ‘과세 사각지대’ 손본다…국세청, 국제공조로 결제내역 확보 추진 [크립토360] 헤럴드경제",
+          "published": "Fri, 27 Nov 2026 21:00:03 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-27T21:00:03+00:00",
+          "published_kst": "2026-11-28 06:00",
+          "is_dated": true,
+          "matched": [],
+          "score": 27,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [
+            "24시간 내"
+          ],
+          "demoted": [],
+          "rank": 7
+        },
+        {
+          "title": "해남군, 영업신고와 사업자등록 '원스톱 통합서비스' 운영 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CQ3E3RmM3Zk9ITWVUM1U1WHlxYV90YWJFcjk4cW1aODBWZWpmM2NLYmx6amEtLUM2QXRLT2VNWUg0aGZDUmVwQktWYU5YYTdXa1IxWlplUDZrdUE?oc=5",
+          "summary": "해남군, 영업신고와 사업자등록 '원스톱 통합서비스' 운영 연합뉴스",
+          "published": "Fri, 27 Nov 2026 04:20:52 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-27T04:20:52+00:00",
+          "published_kst": "2026-11-27 13:20",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 8
+        },
+        {
+          "title": "농협중앙회 세무조사, 지역 농민의 주머니까지 영향 미칠까 - 씨원뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81cDY2dnJLQVh1b3ctQWtOT29XakU5dnc4ZmtDcGJHMGEyV3B1OTkwdTB0S2QtWTR0X1YyTkhXV3FPSEMtZjhMdEhRSWUtQzI5REstQVYxaEZOYlNtQmVQNzJUbkVjQzA?oc=5",
+          "summary": "농협중앙회 세무조사, 지역 농민의 주머니까지 영향 미칠까 씨원뉴스",
+          "published": "Fri, 27 Nov 2026 02:18:04 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-27T02:18:04+00:00",
+          "published_kst": "2026-11-27 11:18",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 9
+        },
+        {
+          "title": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화 - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpOTNJYTNVaWU4WFo4RHhZQkJMcms2UXZ2ZW91ZXpEYlp3Nk5KbXBlOU16ZzYtR2hVMjJnUkpLZm0zNGx1WVN1ZW9ndkR6QU5IMHB4X2hOX19CMVhqTjRYS0sxQ1FqYmQ3cW5GdQ?oc=5",
+          "summary": "[세리포트] ‘조사국장·서울청장’ 거쳐야 오르는 자리…국세청장 ‘성골 코스’의 공식화 세정일보",
+          "published": "Thu, 26 Nov 2026 23:18:15 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T23:18:15+00:00",
+          "published_kst": "2026-11-27 08:18",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 10
         },
         {
           "title": "'국세外 걷으면 간판 바꿔야' 지적에 안덕수 \"고민해보겠다\"(종합2보) - 연합뉴스",
@@ -1851,7 +1871,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 7
+          "rank": 11
         },
         {
           "title": "국세청, 가상자산 추적 어디까지 가능한가?…안덕수 \"현실적 한계 있지만…\" - 한국세정신문",
@@ -1868,24 +1888,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 8
-        },
-        {
-          "title": "주택분 종부세, 부산 2만965명에 870억원 부과…12월 15일까지 내야 - 부산일보",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FQ2RRcWhHSDVaLS03aWZEbGhyRkRBWHlhT3E4R0t4czVzVnRVQWdOSVZRWWRPS3h0TGczRWZfSHhKSnFBMVIzTzNyTW9mdnhZWmQxbmcwem9BbVBodGlySTJGN1MxcHNfM3dKWjkyMFBOQW5s?oc=5",
-          "summary": "주택분 종부세, 부산 2만965명에 870억원 부과…12월 15일까지 내야 부산일보",
-          "published": "Thu, 26 Nov 2026 07:20:49 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-26T07:20:49+00:00",
-          "published_kst": "2026-11-26 16:20",
-          "is_dated": true,
-          "matched": [],
-          "score": 20,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 9
+          "rank": 12
         },
         {
           "title": "안덕수 후보자 “세무사회, 합격자 연수에 과도한 추가 검증 도입 신중해야”",
@@ -1904,26 +1907,58 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 10
+          "rank": 13
         },
         {
-          "title": "국세청 국세 체납관리단 8개월간 총 4018억원 징수",
-          "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000549",
-          "summary": "국세청 국세 체납관리단이 지난 3월부터 10월까지 8개월간 4018억원의 체납액을 징수한 것으로 나타났다.국세청은 2025년 말 기준 국세 체납자 134만명 중 8개월동안 39만7860명을 실태확인 해 4018억원을 징수했다.전화가 25만2486명으로 전체의 63.5%이고, 방문이 14만5374명·36.5%이다.월별로 보면, 3월에는 전화 2988명·방문 5620명 등 총 8608명 실태확인해 8억원을 징수했다.4월은 전화 5637명·방문 1만31명 등 1만5667명에 37억원 징수, 5월 전화 8609명·방문8147명 총 1만67",
-          "published": "2026-11-26 16:00:46",
-          "source": "일간NTN",
-          "published_at": "2026-11-26T07:00:46+00:00",
-          "published_kst": "2026-11-26 16:00",
+          "title": "국세청, 올해 종합부동산세 대상 82만명에 ‘6조원’ 고지서 발송 - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mbk4zRHF2Y2lSM1FUcC1uZThBS2VUanRPdnd1bjlGQTZXRUtuSFRLRVRCSnpnMkx5dEZrVTA0czdNbHBNTmhXM3k1YmFDS29Vck9QZWFSS0xpZFIxWG9qOC1WVHRvTHdteEI4Ng?oc=5",
+          "summary": "국세청, 올해 종합부동산세 대상 82만명에 ‘6조원’ 고지서 발송 세정일보",
+          "published": "Thu, 26 Nov 2026 07:05:27 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T07:05:27+00:00",
+          "published_kst": "2026-11-26 16:05",
           "is_dated": true,
-          "matched": [
-            "국세청"
-          ],
+          "matched": [],
           "score": 20,
           "level": "하",
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 11
+          "rank": 14
+        },
+        {
+          "title": "국세청 국세 체납관리단 8개월간 총 4018억원 징수 - Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84ZWI2WFRlak16aTgwaE9iSG5CWHdQcTRaODBzUkp3dVBHbHU2ZTEzZE1mMTlmUmh4S2hkVnhzLWRPY29qZ2ZkSzBhNjV2d0NTaUY1RVY0WmlEbjNzdWZrdHJENkI3Nmdqb1E?oc=5",
+          "summary": "국세청 국세 체납관리단 8개월간 총 4018억원 징수 Daily NTN",
+          "published": "Thu, 26 Nov 2026 07:00:46 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T07:00:46+00:00",
+          "published_kst": "2026-11-26 16:00",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 15
+        },
+        {
+          "title": "국세청, 올해 종합부동산세 12월 15일까지 납부하세요 - 머니투데이 - 머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxWFVYSURZS1RaQkNNU0h6TjBwOTFWb1NvemI2V0RnbDBCYzdWM0wzckN1a3FGM3VxM3JWc3BhVkhUSHU2SFJNemhaV01TZ0JPZ0ppYWNVSmhONXd1b3RkSUtYVGNUVXZlUDNN0gFwQVVfeXFMT2xGRkJ4ZG5CWXZDT0p6YkNwWEV5VVhWblJLUDhiMkQ5SFQwcnl3Zi1mc21yNUxVQXFHcGdNdlNWTGowcnZvcGdUY3hBSHc1cGFqX1Z1UXlvclVrcEFlMGQwQnFTb1BJYzV5SWU1TVJwTg?oc=5",
+          "summary": "국세청, 올해 종합부동산세 12월 15일까지 납부하세요 - 머니투데이 머니투데이",
+          "published": "Thu, 26 Nov 2026 07:00:00 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T07:00:00+00:00",
+          "published_kst": "2026-11-26 16:00",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 16
         },
         {
           "title": "국세청, 올해분 종부세 82만명에 6조원 고지…지난해보다 19만명 증가 - 조세금융신문",
@@ -1940,7 +1975,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 12
+          "rank": 17
         },
         {
           "title": "국세청, 2026년 종합부동산세 12월 15일까지 납부해야 - Daily NTN",
@@ -1957,7 +1992,24 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 13
+          "rank": 18
+        },
+        {
+          "title": "[안덕수 청문회] “이재명식 매도인 대출, 언론보도 보고 과세 여부 정했다는 국세청장 후보자” - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82QTlubDFmS3NtUDFNNWVXSFR3ajN5WlBPMmpzWUxfTk9YUFIxQ0lVMGVNMkdfV1FCazFaMjB6bmtKX3VXNno1X2VPbDdMWjNkRjNmdUNtUUg3RmpEUXdUaFU0ZlBKTDlKbHRmZw?oc=5",
+          "summary": "[안덕수 청문회] “이재명식 매도인 대출, 언론보도 보고 과세 여부 정했다는 국세청장 후보자” 세정일보",
+          "published": "Thu, 26 Nov 2026 06:20:53 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-26T06:20:53+00:00",
+          "published_kst": "2026-11-26 15:20",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 19
         },
         {
           "title": "李 하명 세무조사 지적에 국세청장 후보자 “법과 원칙에 따라 공정하게 할 것” - Chosunbiz",
@@ -1974,16 +2026,16 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 14
+          "rank": 20
         },
         {
-          "title": "국세청장 후보자 \"확인만으로 세금 신고 끝…AI로 세무 상담\" - 세무사신문",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3dUJid2kwal9OWEdYTFpwOXItdFg0QXl3Y3k3SWtvUjktaEgyV1BHdi1WaXJlMllYSzNNYVRvU2lyWUVteG1jV2JrSGNiRmRZU19FckZSXzdvV3pyUzR3Yl81Ykk3LVlfenpWaTVB?oc=5",
-          "summary": "국세청장 후보자 \"확인만으로 세금 신고 끝…AI로 세무 상담\" 세무사신문",
-          "published": "Thu, 26 Nov 2026 04:32:10 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-26T04:32:10+00:00",
-          "published_kst": "2026-11-26 13:32",
+          "title": "안덕수 국세청장 후보 “세무조사는 시그널…탈루혐의 막기 위한 목적” - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ2tZZElsbVNqWXQwenlyVEhyTnV3M0t1N0pGaWVkYlowajlqbVF6OE5vaEpsRjZRTFNqMUZOdjVsWHpJUldTckh3VlJOMTYzdHAxWkl3c25ic2JHalZjOGNodl9mQVFwT0F5aXp4UWRpbXZPVXZWbklhX1FCdjd5dg?oc=5",
+          "summary": "안덕수 국세청장 후보 “세무조사는 시그널…탈루혐의 막기 위한 목적” 이데일리",
+          "published": "Thu, 26 Nov 2026 05:22:16 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-26T05:22:16+00:00",
+          "published_kst": "2026-11-26 14:22",
           "is_dated": true,
           "matched": [],
           "score": 20,
@@ -1991,7 +2043,75 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 15
+          "rank": 21
+        },
+        {
+          "title": "[안덕수 청문회] “세무조사는 시그널…성실신고 담보위해 메시지를 국민께 전하는게 주 목적” - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5TWt4TVRSZHRScURlTGw2UjRqVXVyTkJ2a0VIZWxqbW81UmtDS2xyRW81dVlKVWgyVnJOY2laRERxWG1wVUxuTWdoUDV1OWR1UUVMVzJTMUJpR09OX214SDFvRkZmMDl2RDlVbg?oc=5",
+          "summary": "[안덕수 청문회] “세무조사는 시그널…성실신고 담보위해 메시지를 국민께 전하는게 주 목적” 세정일보",
+          "published": "Thu, 26 Nov 2026 04:43:12 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-26T04:43:12+00:00",
+          "published_kst": "2026-11-26 13:43",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 22
+        },
+        {
+          "title": "\"대통령 발언 후 40일 안에 세무조사\"…\"법과 원칙에 따라 공정하게\" - 한국세정신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTFB4RmdvSEJ4eDVRMUhSVFRYRXEtZi13UjR6X1Jld2dzNzg1QzJNQUpndWt1dmhzNzJJMWNpcVJjYmwyWnBLZU9MV3RfUEtPMk5taDZKVHNYcEpkbDJDTkh4d2g?oc=5",
+          "summary": "\"대통령 발언 후 40일 안에 세무조사\"…\"법과 원칙에 따라 공정하게\" 한국세정신문",
+          "published": "Thu, 26 Nov 2026 04:17:01 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T04:17:01+00:00",
+          "published_kst": "2026-11-26 13:17",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 23
+        },
+        {
+          "title": "국세청 수장에 또 조사 전문가…국회가 우려한 것은 - 택스워치",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oZVNpYnd2UmZlTmdwcXEzbGI4SGs2eXZROVA2bTRQR2xWbnZtbU5aeTBhLVkwMnY3THNNTVlQTzBLVVowbnBtdldHajhLYU5sLWczM2ZPSWNFdWRGeVQ5S09Iaw?oc=5",
+          "summary": "국세청 수장에 또 조사 전문가…국회가 우려한 것은 택스워치",
+          "published": "Thu, 26 Nov 2026 04:01:01 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T04:01:01+00:00",
+          "published_kst": "2026-11-26 13:01",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 24
+        },
+        {
+          "title": "국세청 '하명 세무조사' 논란…안덕수 후보자 \"세무조사는 시그널…성실신고 담보\" - 뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjY0tFVE1zSjg2Q25vb1g4ZFFWSnhlMTVKQVdHaHFZcDVSWVJCN2tuU1RxOG9QWENqQjBzblVSNWdsaE41QzhHT1pGeDFQZmo5djZmOGhIRDhCa2kz?oc=5",
+          "summary": "국세청 '하명 세무조사' 논란…안덕수 후보자 \"세무조사는 시그널…성실신고 담보\" 뉴스핌",
+          "published": "Thu, 26 Nov 2026 02:56:00 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T02:56:00+00:00",
+          "published_kst": "2026-11-26 11:56",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 25
         },
         {
           "title": "안덕수 국세청장 후보자 \"주식시장·부동산·민생침해 탈세에 조사 역량 집중하겠다\" - 한국세정신문",
@@ -2008,7 +2128,41 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 16
+          "rank": 26
+        },
+        {
+          "title": "국세청, 내년부터 3년간 ‘AI 대전환’…AI 탈세 분석 결과 세무조사에 활용 - Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uYXMzZ0hpbU9LMzdWbjFBRmRtSF8zTnlHRk1vOGZoX0pqLVVCb1hiWXNVOTJNa09pV3hDODhQNmN6M3FFNzc5M1A5N25Uc1A1TkJvUG9XRXF5cDU2OGd0X0NQV2hlYndwb0E?oc=5",
+          "summary": "국세청, 내년부터 3년간 ‘AI 대전환’…AI 탈세 분석 결과 세무조사에 활용 Daily NTN",
+          "published": "Thu, 26 Nov 2026 00:19:06 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-26T00:19:06+00:00",
+          "published_kst": "2026-11-26 09:19",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 27
+        },
+        {
+          "title": "국세청 ‘AI 대전환’에 1678억원 투입…안덕수 “AI 탈루 분석, 세무조사 선정에 활용” - 세정일보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rWGhoN1pDckE1Tkx3THduTXRrdWdmYTFxVlpmaVdjTHNkdEEzc3hISThCMFA1NE1QNUctTVBxeFF1VFgxdmlOajRodjF3UHVKS3cwZEJXZHBCZENleDR6V1RMb2ZvWlRIUWJibQ?oc=5",
+          "summary": "국세청 ‘AI 대전환’에 1678억원 투입…안덕수 “AI 탈루 분석, 세무조사 선정에 활용” 세정일보",
+          "published": "Wed, 25 Nov 2026 23:02:37 GMT",
+          "source": "국세청 동향",
+          "published_at": "2026-11-25T23:02:37+00:00",
+          "published_kst": "2026-11-26 08:02",
+          "is_dated": true,
+          "matched": [],
+          "score": 20,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 28
         },
         {
           "title": "[절세톡톡] 승계조합원이 준공후 매각하면 보유기간이 리셋될까요?",
@@ -2027,264 +2181,23 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 17
-        },
-        {
-          "title": "심상치 않은 국세청 기업 비정기조사…5년내 최다 - 한국세정신문",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nRXJONko0MW5wa2Qtb2pwVkZCM181Vm5ZWjJ3MTFzVmdpejdxdHFOemE5NzJUZEZra3Bka3BrdzlObm01TnVNQ0V0NGlSZ2pHUzVaRVZTdzB6NnlIcE9naHJ0OGo?oc=5",
-          "summary": "심상치 않은 국세청 기업 비정기조사…5년내 최다 한국세정신문",
-          "published": "Wed, 25 Nov 2026 22:34:20 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-25T22:34:20+00:00",
-          "published_kst": "2026-11-26 07:34",
-          "is_dated": true,
-          "matched": [],
-          "score": 20,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 18
-        },
-        {
-          "title": "'경주 CEO 포럼' 개최…대구국세청, 세무정보 안내 - 한국세정신문",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CNzBNNFVrTjd2U2RDcUNNN0V3UkVNWGRBb0lnRkJlNVpPSlR5V2J4dTVZMjNZbGxIbXpNRkVMZ1NzdUZrTXYzV0VBbmRuV0tpNm9vNFVVU0djSlQ2ODFtLTBuRFU?oc=5",
-          "summary": "'경주 CEO 포럼' 개최…대구국세청, 세무정보 안내 한국세정신문",
-          "published": "Wed, 25 Nov 2026 00:25:05 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-25T00:25:05+00:00",
-          "published_kst": "2026-11-25 09:25",
-          "is_dated": true,
-          "matched": [],
-          "score": 20,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 19
-        },
-        {
-          "title": "외제차 몰고 고가주택 살면서 체납…국세청, 1만명 관리단으로 ‘현장 확인’ 나선다 - :: 위즈경제 ::",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96TEx0SE9PeTdXbm5MZGRLcE9vUkstSUdzX1pvQm9QbDhRX1lKUnZhSm5keDZJNjVVdjBUNzBLMmtEUzdGem1MWFZzeGdfR0VUeHo5cg?oc=5",
-          "summary": "외제차 몰고 고가주택 살면서 체납…국세청, 1만명 관리단으로 ‘현장 확인’ 나선다 :: 위즈경제 ::",
-          "published": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-24T08:00:00+00:00",
-          "published_kst": "2026-11-24 17:00",
-          "is_dated": true,
-          "matched": [],
-          "score": 15,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 20
-        },
-        {
-          "title": "납세자연맹 “국세청, ‘선박왕’ 권혁 회장에 공식 사과하라”…권리 침해 등 7가지 이유 제시 - 해사신문",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DWVE2WGVfNzlnWnBxSUpxZF9TT0hfQjEtQk1iM1YyOHZTODlfaEplV1pRcW0wN3djelNOMW9DYUJVckpFVzBWOE13c2xkcFppYkxFaGhCOFFJaGg1dkJRUGM3eUFpWFJRR05V?oc=5",
-          "summary": "납세자연맹 “국세청, ‘선박왕’ 권혁 회장에 공식 사과하라”…권리 침해 등 7가지 이유 제시 해사신문",
-          "published": "Mon, 23 Nov 2026 23:15:00 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-23T23:15:00+00:00",
-          "published_kst": "2026-11-24 08:15",
-          "is_dated": true,
-          "matched": [],
-          "score": 15,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 21
-        },
-        {
-          "title": "학술 및 기술연구용역 법인 부가세 면세 여부 - www.intn.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFQ3J6X3kwSTU0cHI4bEkyazJQVnFGUHE1NUlWU1VRbE5fbnNpbm5Lb1loRlVYQWo2SkwtclBINDJxVDBoLVB1VzJlTXF5X2tVdGdidDhJMTAyU003X3A2UU1Eb29CQQ?oc=5",
-          "summary": "학술 및 기술연구용역 법인 부가세 면세 여부 www.intn.co.kr",
-          "published": "Sat, 21 Nov 2026 21:25:42 GMT",
-          "source": "예규·유권해석",
-          "published_at": "2026-11-21T21:25:42+00:00",
-          "published_kst": "2026-11-22 06:25",
-          "is_dated": true,
-          "matched": [],
-          "score": 15,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 22
-        },
-        {
-          "title": "부산지방국세청, 적조 피해 어민 세금 납부 최대 2년 유예 - 조세일보",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zWl92ckcteV9GSkk1YmZCeW1oRDYtZEVsUi1Wa2xPWFlrN0pQeWxadXo3NmtFMGFZZy1PQkV6OEJQdTVQOEdQUXhkd0owOHI3YkFnbnI4OUpuMEhqYUF3?oc=5",
-          "summary": "부산지방국세청, 적조 피해 어민 세금 납부 최대 2년 유예 조세일보",
-          "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "source": "조세일보",
-          "published_at": "2026-11-16T08:00:00+00:00",
-          "published_kst": "2026-11-16 17:00",
-          "is_dated": true,
-          "matched": [
-            "국세청"
-          ],
-          "score": 12,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 23
-        },
-        {
-          "title": "세무사회, 수습세무사 교육에 ‘추가시험’ 또는 ‘별도 수료요건 신설’ 없다",
-          "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000578",
-          "summary": "지난 26일 국회 인사청문회에서 안덕수 국세청장 후보자가 “수습세무사 수료 과정에 과도한 요건을 추가하는 것은 또 다른 피해를 초래할 수 있어 신중하게 결정해야한다”고 답변한 것과 관련, 한국세무사회는 평가방식의 개선일 뿐 '새로운 수료 요건 신설이 아니'라고 27일 해명했다. 당시 인사청문회에서 이모 의원은 안덕수 국세청장 후보자에게 “세무사회가 국가시험에 합격한 사람들에게 다시 법에 없는 시험을 보게 한다”고 질의했다.이와 관련 한국세무사회(회장 구재이)는 이번 세무사시험 AI 부정행위 사건으로 국가전문자격시험의 공정성과 신뢰성",
-          "published": "2026-11-27 15:14:16",
-          "source": "일간NTN",
-          "published_at": "2026-11-27T06:14:16+00:00",
-          "published_kst": "2026-11-27 15:14",
-          "is_dated": true,
-          "matched": [
-            "국세청"
-          ],
-          "score": 7,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사"
-          ],
-          "rank": 24
-        },
-        {
-          "title": "한세회, \"수습세무사 실무교육 평가 강화, '추가시험'·'별도 수료요건 신설' 아니다\"",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61319",
-          "summary": "한국세무사회(회장 구재이)는 26일 국회에서 열린 안덕수 국세청장 후보자 인사청문회에서 나온 수습세무사 실무교육의 평가체계 강화 방안에 대한 우려에 관해 27일 입장을 밝혔다. 한세회는 수습세무사 실무교육 과정에서 평가방식을 개선하려는 것으로 시험을 추가하거나 수료요건을 신설하는 것이 아니라는 설명이다.한세회는 이번 세무사시험 AI 부정행위 사건으로 국가전문자격시험의 공정성과 신뢰성에 대한 국민적 우려가 커진 만큼, 기존 수습세무사 실무교육 과정에서 AI 사용을 배제하고 보다 객관적인 평가가 이뤄질 수 있도록 평가방식을 개선하려는",
-          "published": "2026-11-27 13:08:28",
-          "source": "세정일보",
-          "published_at": "2026-11-27T04:08:28+00:00",
-          "published_kst": "2026-11-27 13:08",
-          "is_dated": true,
-          "matched": [
-            "국세청"
-          ],
-          "score": 7,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사"
-          ],
-          "rank": 25
-        },
-        {
-          "title": "[국세청장 인사청문회 이모저모]....“선후배들이 전화해 좀 살살하라고....” - Daily NTN",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IZGp3MWoxYVVPcWpWcHViTTdaNGtfbzVTbGZSbTFEMThybWlWRUVWWF9mUmhNU3EwMkVGTVprNkRYX1dDT1BzRWtGdTJhbkJvSUJSanpNZGkxQlgteWlXWXczYURkd2RVMFE?oc=5",
-          "summary": "[국세청장 인사청문회 이모저모]....“선후배들이 전화해 좀 살살하라고....” Daily NTN",
-          "published": "Fri, 27 Nov 2026 02:43:36 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T02:43:36+00:00",
-          "published_kst": "2026-11-27 11:43",
-          "is_dated": true,
-          "matched": [],
-          "score": 7,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사"
-          ],
-          "rank": 26
-        },
-        {
-          "title": "[인사] 2026 하반기 부산지방국세청 6급 이하 승진 (2026.11.30) - Daily NTN",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jcE9BRlJkd3hWWHhPcnI5c1RRb2NZYktXSzlYTjZiSDBKcXdKdXpqT1ZVTlItVWN6MkJhalNpRmJrdE1mNUxFY09QNDZ5TzF6QjJvNkpNcUIzQVE2T0doRmJONG45NHdwY0E?oc=5",
-          "summary": "[인사] 2026 하반기 부산지방국세청 6급 이하 승진 (2026.11.30) Daily NTN",
-          "published": "Fri, 27 Nov 2026 09:49:20 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T09:49:20+00:00",
-          "published_kst": "2026-11-27 18:49",
-          "is_dated": true,
-          "matched": [],
-          "score": 0,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사",
-            "승진"
-          ],
-          "rank": 27
-        },
-        {
-          "title": "[인사] 2026 하반기 대구지방국세청 6급 이하 승진 (2026.11.30) - Daily NTN",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVMFZYV2oyOUoyYmUxaEdrQ19tYm5FUnlSTC05Zlp1dGR1NHJQTXhDM01mNmQ2emJLZHNaUEVmNy1yRHBlTUhZbWN5c2NxaTN2dE1oS2FVakRyX210bWI5VFFyMFZUNE1nMnc?oc=5",
-          "summary": "[인사] 2026 하반기 대구지방국세청 6급 이하 승진 (2026.11.30) Daily NTN",
-          "published": "Fri, 27 Nov 2026 09:46:32 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T09:46:32+00:00",
-          "published_kst": "2026-11-27 18:46",
-          "is_dated": true,
-          "matched": [],
-          "score": 0,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사",
-            "승진"
-          ],
-          "rank": 28
-        },
-        {
-          "title": "[인사] 2026 하반기 광주지방국세청 6급 이하 승진 (2026.11.30) - Daily NTN",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsVUdyUGp0Q3Q4c0tsU2o1MjJoRnQ5cERIbllyd1ZRRjU3aGZzLW5EcVRiaVZ4cEZIVG5KWUJMejdJVy03bEY2MjRuSThDTWhENVpDaDZ6R0tfaGEtd01TdW9nSzBHSkZ6R1E?oc=5",
-          "summary": "[인사] 2026 하반기 광주지방국세청 6급 이하 승진 (2026.11.30) Daily NTN",
-          "published": "Fri, 27 Nov 2026 09:44:35 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T09:44:35+00:00",
-          "published_kst": "2026-11-27 18:44",
-          "is_dated": true,
-          "matched": [],
-          "score": 0,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "인사",
-            "승진"
-          ],
           "rank": 29
         },
         {
-          "title": "국세청, 6급 이하 1363명 정기 승진 단행…2007년 이후 최대 규모 - 미래경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPTWdCa0pHUmdEN2gyQW1qYnZIUFJYU0JRcDBhYzU1NHJhTkp1UEFiaDZ3RzlhRmIyZGpleFNaRUJmRFRLWUlUUzRzcHVIVWR3YnhhNXZJZTdnTFZyU0lMY1dSMzFSWEJUX1AyNg?oc=5",
-          "summary": "국세청, 6급 이하 1363명 정기 승진 단행…2007년 이후 최대 규모 미래경제",
-          "published": "Fri, 27 Nov 2026 07:58:01 GMT",
-          "source": "국세청 동향",
-          "published_at": "2026-11-27T07:58:01+00:00",
-          "published_kst": "2026-11-27 16:58",
+          "title": "금융위, \"자본시장 개혁 전담기구 구성, 회의일정 결정된 바 없어\" - Daily NTN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NVXlXcjhJdm50SUV3SFo3ckR0WlpDbXl0d1M1SjFjZ2xXQktBeXd1VXpFTGxTWmtzTU1YV1lZRmx3S194QnRtN0NZMmU2ZkVxRWkwT05RV1FlYzdCRU42MXp4dFlHNnBXQWc?oc=5",
+          "summary": "금융위, \"자본시장 개혁 전담기구 구성, 회의일정 결정된 바 없어\" Daily NTN",
+          "published": "Wed, 25 Nov 2026 11:20:39 GMT",
+          "source": "국세청 보도자료",
+          "published_at": "2026-11-25T11:20:39+00:00",
+          "published_kst": "2026-11-25 20:20",
           "is_dated": true,
           "matched": [],
-          "score": 0,
+          "score": 15,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [
-            "승진"
-          ],
+          "reasons": [],
+          "demoted": [],
           "rank": 30
         }
       ]
@@ -2292,7 +2205,7 @@
     {
       "id": "etc",
       "label": "그 밖의 세무 뉴스",
-      "total": 23,
+      "total": 24,
       "items": [
         {
           "title": "K-관세행정시스템, 중남미 수출 교두보 확보..과테말라 전자통관시스템 개통",
@@ -2306,35 +2219,12 @@
           "matched": [
             "관세"
           ],
-          "score": 15,
+          "score": 8,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [],
           "rank": 1
-        },
-        {
-          "title": "(동영상) 대법 \"소멸시효 지난 과거사 피해자도 국가배상 청구 가능\" - 조세금융신문",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ycG56SFRqLTN6cGdiRHRiWkN1WC1GTzQwMllIMGp0NmVneDVjVDdlOGJjRGhPWlVyV1dDWDF5bmNfaG1wbjhERE5YZUR1T2xpSWRLMi1JQjY0ZHFSeEZBcw?oc=5",
-          "summary": "(동영상) 대법 \"소멸시효 지난 과거사 피해자도 국가배상 청구 가능\" 조세금융신문",
-          "published": "Fri, 27 Nov 2026 01:09:37 GMT",
-          "source": "조세금융신문",
-          "published_at": "2026-11-27T01:09:37+00:00",
-          "published_kst": "2026-11-27 10:09",
-          "is_dated": true,
-          "matched": [
-            "세금"
-          ],
-          "score": 15,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 2
         },
         {
           "title": "관세청, 과테말라에 ‘유니패스’ 개통…K-관세행정시스템, 중남미 수출확대 교두보 확보",
@@ -2348,35 +2238,12 @@
           "matched": [
             "관세"
           ],
-          "score": 15,
+          "score": 8,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [],
-          "rank": 3
-        },
-        {
-          "title": "법인세 내는데 또?…유럽 13개국의 '은행세' [글로벌 TAX] - 조세일보",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCSUdGcmlFbW54OF9EY0ZQcUc1QXJtRU5aYkhwR3dfaWlaQV8wVDdwS0dYVGF0SUFZWjJ4YlFsLUdPU25rZXZWX1BzaEY1QUhDZTZvLTZoY3VJX0RVTlVN?oc=5",
-          "summary": "법인세 내는데 또?…유럽 13개국의 '은행세' [글로벌 TAX] 조세일보",
-          "published": "Thu, 26 Nov 2026 21:00:00 GMT",
-          "source": "조세일보",
-          "published_at": "2026-11-26T21:00:00+00:00",
-          "published_kst": "2026-11-27 06:00",
-          "is_dated": true,
-          "matched": [
-            "법인세"
-          ],
-          "score": 15,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
-          "demoted": [],
-          "rank": 4
+          "rank": 2
         },
         {
           "title": "[Q&A] 종합부동산세 고지(신고) 및 납부 관련 문답",
@@ -2396,7 +2263,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 5
+          "rank": 3
         },
         {
           "title": "[Q&A] 종합부동산세 고지(신고) 및 납부",
@@ -2416,7 +2283,26 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 6
+          "rank": 4
+        },
+        {
+          "title": "서울 아파트값 상승세 멈추나…하락 자치구 9곳으로 확대 - 조세금융신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmbHM4Z1NfZlpXS1hnM2NIVWxjRnF5QUc3UmU0NnN4Qm5KMzhrYV9ZdDVQb083YzZ2Y3dzaktBcHNTX1JqT2xRSjZRQmlqTVBDa3RFcDVuQ3RSbmhBczlTNGtDWQ?oc=5",
+          "summary": "서울 아파트값 상승세 멈추나…하락 자치구 9곳으로 확대 조세금융신문",
+          "published": "Thu, 26 Nov 2026 05:00:00 GMT",
+          "source": "조세금융신문",
+          "published_at": "2026-11-26T05:00:00+00:00",
+          "published_kst": "2026-11-26 14:00",
+          "is_dated": true,
+          "matched": [
+            "세금"
+          ],
+          "score": 8,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 5
         },
         {
           "title": "[이슈체크] 역대급 대미흑자 관세 부메랑 피했다…15% 사수에 일단 안도 - 조세금융신문",
@@ -2436,26 +2322,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 7
-        },
-        {
-          "title": "관세청, 경찰청과 ‘인터폴 전산망 공동활용’ 협약…무역·외환·마약 등 초국가범죄 대응체계 구축",
-          "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61280",
-          "summary": "내년부터 관세청은 경찰청을 거치지 않고 인터폴 수배 정보를 직접 조회할 수 있게 된다.인터폴 전산망을 활용, 지능화되고 있는 무역·외환 범죄 및 마약밀수 행위 차단을 위한 부처간 협업 일환이다.관세청은 25일 경찰청, 대통령경호처, 문체부와 ‘인터폴 전산망 관계기관 공동활용’양해각서’를 체결했다.양해각서를 체결한 4개 기관은 각자의 업무 범위에서 인터폴 수배 정보를 직접 조회할수 있게 된다.이번 협약은 무역·외환·마약 등 초국가범죄에 정부기관이 현장에서 더욱 신속히 대응할수 있는 기반이 마련됐다는 데 의미가 있다.양해각서에 따라 소",
-          "published": "2026-11-25 16:17:32",
-          "source": "세정일보",
-          "published_at": "2026-11-25T07:17:32+00:00",
-          "published_kst": "2026-11-25 16:17",
-          "is_dated": true,
-          "matched": [
-            "관세"
-          ],
-          "score": 8,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 8
+          "rank": 6
         },
         {
           "title": "[속보] 트럼프 \"젠슨 황 엔비디아 CEO 복귀, 올바르고 적절한 결정\" - 조세금융신문",
@@ -2474,7 +2341,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 9
+          "rank": 7
         },
         {
           "title": "앤트로픽 급등락에 월가 AI수익성 우려·실리콘밸리 낙관론 교차 - 조세금융신문",
@@ -2493,51 +2360,7 @@
           "level_hint": "참고",
           "reasons": [],
           "demoted": [],
-          "rank": 10
-        },
-        {
-          "title": "서재권 세무사(서광주) 빙모상 - 한국세정신문",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ld0ZrQ2pKb1BxN1FSTlZ0MWI0VTVQOUJfQVBaQVdsMUpQSTFBTXN4QjZXQWZjNGstdmRJUXhwY0ZIU3FQSjZsUVIyUURkM0NlNDZ4aG9SbjJVQ2JjTVpr?oc=5",
-          "summary": "서재권 세무사(서광주) 빙모상 한국세정신문",
-          "published": "Sat, 21 Nov 2026 07:01:36 GMT",
-          "source": "한국세정신문",
-          "published_at": "2026-11-21T07:01:36+00:00",
-          "published_kst": "2026-11-21 16:01",
-          "is_dated": true,
-          "matched": [
-            "세무",
-            "국세",
-            "세정",
-            "세무사"
-          ],
-          "score": 3,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 11
-        },
-        {
-          "title": "차준한 세무사(전주) 모친상 - 한국세정신문",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBobUJpN212MjA5aTl3YkcwYUg0LW54MTJxamRfU2dmVmZ0UjFNdmEtOHluREg1TlZCdzJLZjdmZUhmVWFMUmZCcExpc3poZmpyUG52TmJ1Tks5RzYyU2xJ?oc=5",
-          "summary": "차준한 세무사(전주) 모친상 한국세정신문",
-          "published": "Sat, 21 Nov 2026 00:14:45 GMT",
-          "source": "한국세정신문",
-          "published_at": "2026-11-21T00:14:45+00:00",
-          "published_kst": "2026-11-21 09:14",
-          "is_dated": true,
-          "matched": [
-            "세무",
-            "국세",
-            "세정",
-            "세무사"
-          ],
-          "score": 3,
-          "level": "하",
-          "level_hint": "참고",
-          "reasons": [],
-          "demoted": [],
-          "rank": 12
+          "rank": 8
         },
         {
           "title": "김정훈 역삼세무사회장 “AI 활용에 책임도 져야 경쟁력 있는 세무사”",
@@ -2557,13 +2380,11 @@
           "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "인사"
           ],
-          "rank": 13
+          "rank": 9
         },
         {
           "title": "한국회계기준원, 제9대 회계기준위원회 상임위원 선임",
@@ -2582,14 +2403,12 @@
           "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "선임",
             "총회"
           ],
-          "rank": 14
+          "rank": 10
         },
         {
           "title": "관세청, 무역기반 재정·금융 편취 범죄 근절 협업 위해 6개 기관과 MOU 체결",
@@ -2606,13 +2425,11 @@
           "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "출범"
           ],
-          "rank": 15
+          "rank": 11
         },
         {
           "title": "AI가 시험까지 푸는 시대… 황병찬 회장 “전문가 양성체계 다시 짜야”",
@@ -2630,13 +2447,11 @@
           "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "세미나"
           ],
-          "rank": 16
+          "rank": 12
         },
         {
           "title": "부산지방세무사회, 이틀 걸쳐 '사랑의 김장 나눔' 봉사",
@@ -2655,13 +2470,11 @@
           "score": 0,
           "level": "하",
           "level_hint": "참고",
-          "reasons": [
-            "24시간 내"
-          ],
+          "reasons": [],
           "demoted": [
             "봉사"
           ],
-          "rank": 17
+          "rank": 13
         },
         {
           "title": "한국세무사회, 사무처 특별승진·승급 인사 단행",
@@ -2685,7 +2498,7 @@
             "인사",
             "승진"
           ],
-          "rank": 18
+          "rank": 14
         },
         {
           "title": "관세청, 중기부·금감원 등 6개 기관과 ‘무역기반 재정·금융 편취범죄(TBFC)’ 합동점검·단속 강화",
@@ -2706,7 +2519,7 @@
           "demoted": [
             "출범"
           ],
-          "rank": 19
+          "rank": 15
         },
         {
           "title": "[인사] 삼성자산운용 - 조세금융신문",
@@ -2727,7 +2540,7 @@
           "demoted": [
             "인사"
           ],
-          "rank": 20
+          "rank": 16
         },
         {
           "title": "한세회, 제3회 세무회계 경진대회 시상식 개최...올해의 세무회계왕, C&O세무회계 김훈",
@@ -2750,7 +2563,7 @@
           "demoted": [
             "시상"
           ],
-          "rank": 21
+          "rank": 17
         },
         {
           "title": "[인사] 삼성카드 - 조세금융신문",
@@ -2771,7 +2584,28 @@
           "demoted": [
             "인사"
           ],
-          "rank": 22
+          "rank": 18
+        },
+        {
+          "title": "[인사] 삼성생명 - 조세금융신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjSDQtVzExQzREQ3g0VnotMUVmWEc5WUNUWG5wQ3ZBX2JNSjlVZ1ZLWXFCLTBIemFta002dFo2M1B1dDFzVTNMR2FIWTJkQkx1cFJ0b0hCYzd4WU1Ec0w3bGJwWQ?oc=5",
+          "summary": "[인사] 삼성생명 조세금융신문",
+          "published": "Thu, 26 Nov 2026 00:32:54 GMT",
+          "source": "조세금융신문",
+          "published_at": "2026-11-26T00:32:54+00:00",
+          "published_kst": "2026-11-26 09:32",
+          "is_dated": true,
+          "matched": [
+            "세금"
+          ],
+          "score": 0,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [
+            "인사"
+          ],
+          "rank": 19
         },
         {
           "title": "[부고] 이창봉(삼성증권 이사)씨 빙모상 - 조세금융신문",
@@ -2792,7 +2626,92 @@
           "demoted": [
             "부고"
           ],
+          "rank": 20
+        },
+        {
+          "title": "서재권 세무사(서광주) 빙모상 - 한국세정신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ld0ZrQ2pKb1BxN1FSTlZ0MWI0VTVQOUJfQVBaQVdsMUpQSTFBTXN4QjZXQWZjNGstdmRJUXhwY0ZIU3FQSjZsUVIyUURkM0NlNDZ4aG9SbjJVQ2JjTVpr?oc=5",
+          "summary": "서재권 세무사(서광주) 빙모상 한국세정신문",
+          "published": "Sat, 21 Nov 2026 07:01:36 GMT",
+          "source": "한국세정신문",
+          "published_at": "2026-11-21T07:01:36+00:00",
+          "published_kst": "2026-11-21 16:01",
+          "is_dated": true,
+          "matched": [
+            "세무",
+            "국세",
+            "세정",
+            "세무사"
+          ],
+          "score": 0,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 21
+        },
+        {
+          "title": "차준한 세무사(전주) 모친상 - 한국세정신문",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11dnd4a0RJSnczb0JRY3A2dWxIY2RXVXBfU25KMFowMkVhRWRxaVBwVkdvWi1UdzNfT0tUWjN0WEdITGx6YmxhOFItQlhaUFlKLUdFeTNuZElFRm5hR2VxcEhnRWI?oc=5",
+          "summary": "차준한 세무사(전주) 모친상 한국세정신문",
+          "published": "Sat, 21 Nov 2026 00:14:45 GMT",
+          "source": "한국세정신문",
+          "published_at": "2026-11-21T00:14:45+00:00",
+          "published_kst": "2026-11-21 09:14",
+          "is_dated": true,
+          "matched": [
+            "세무",
+            "국세",
+            "세정",
+            "세무사"
+          ],
+          "score": 0,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 22
+        },
+        {
+          "title": "[동정]광주지방국세동우회, 신임 회장에 최재훈 세무사 선출 - 한국세정신문",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ld1QtVVJad3Jkd3ltZl9mVlFXbWxIdTVueUpVU2NfU1Y2eXp4WjQ2ejA4TWliR3lSQUxCcEhodWlDTlFZZlN5MzBpQVVwSGVuYnJZY2c5RjgtWTlkY3Z3?oc=5",
+          "summary": "[동정]광주지방국세동우회, 신임 회장에 최재훈 세무사 선출 한국세정신문",
+          "published": "Fri, 20 Nov 2026 02:31:40 GMT",
+          "source": "한국세정신문",
+          "published_at": "2026-11-20T02:31:40+00:00",
+          "published_kst": "2026-11-20 11:31",
+          "is_dated": true,
+          "matched": [
+            "세무",
+            "국세",
+            "세정",
+            "세무사"
+          ],
+          "score": 0,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
           "rank": 23
+        },
+        {
+          "title": "민주당, '미 중간선거 시사점' 토론회…세금·부동산이 화두 - 조세일보",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzRmE2QTFrazBZc0VubnlhOEx5clYtV3pQTHhSc2lmZUROYjZEZ3JkYnhFNzNBR3Y0ZExEQm1aWnBEVUxZZ0lPZXYyOWkwM3pMdGFIVFgwNWhHVndKNk5v?oc=5",
+          "summary": "민주당, '미 중간선거 시사점' 토론회…세금·부동산이 화두 조세일보",
+          "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "source": "조세일보",
+          "published_at": "2026-11-17T08:00:00+00:00",
+          "published_kst": "2026-11-17 17:00",
+          "is_dated": true,
+          "matched": [
+            "세금"
+          ],
+          "score": 0,
+          "level": "하",
+          "level_hint": "참고",
+          "reasons": [],
+          "demoted": [],
+          "rank": 24
         }
       ]
     }
@@ -2804,7 +2723,7 @@
       "name": "경정청구",
       "url": "https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%95%EC%B2%AD%EA%B5%AC&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 11,
+      "count": 12,
       "error": null
     },
     {
@@ -2822,7 +2741,7 @@
       "name": "가산세",
       "url": "https://news.google.com/rss/search?q=%EA%B0%80%EC%82%B0%EC%84%B8%20%EB%B6%80%EB%8B%B9%EA%B3%BC%EC%86%8C%EC%8B%A0%EA%B3%A0&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -2831,7 +2750,7 @@
       "name": "R&D 세액공제",
       "url": "https://news.google.com/rss/search?q=%EC%97%B0%EA%B5%AC%EC%9D%B8%EB%A0%A5%EA%B0%9C%EB%B0%9C%EB%B9%84%20%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -2840,7 +2759,7 @@
       "name": "통합투자세액공제",
       "url": "https://news.google.com/rss/search?q=%ED%86%B5%ED%95%A9%ED%88%AC%EC%9E%90%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 6,
+      "count": 1,
       "error": null
     },
     {
@@ -2849,7 +2768,7 @@
       "name": "세법개정안",
       "url": "https://news.google.com/rss/search?q=%EC%84%B8%EB%B2%95%EA%B0%9C%EC%A0%95%EC%95%88&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 22,
+      "count": 15,
       "error": null
     },
     {
@@ -2858,7 +2777,7 @@
       "name": "시행령 개정",
       "url": "https://news.google.com/rss/search?q=%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9%20%EA%B0%9C%EC%A0%95&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 3,
       "error": null
     },
     {
@@ -2867,7 +2786,7 @@
       "name": "법인세법 개정",
       "url": "https://news.google.com/rss/search?q=%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95%20%EA%B0%9C%EC%A0%95&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -2876,7 +2795,7 @@
       "name": "조특법 개정",
       "url": "https://news.google.com/rss/search?q=%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95%20%EA%B0%9C%EC%A0%95&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 5,
       "error": null
     },
     {
@@ -2903,7 +2822,7 @@
       "name": "서울지방국세청 조사국",
       "url": "https://news.google.com/rss/search?q=%EC%84%9C%EC%9A%B8%EC%A7%80%EB%B0%A9%EA%B5%AD%EC%84%B8%EC%B2%AD%20%EC%A1%B0%EC%82%AC%EA%B5%AD&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "error": null
     },
     {
@@ -2912,7 +2831,7 @@
       "name": "추징",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%EC%84%B8%EC%B2%AD%20%EC%B6%94%EC%A7%95%20%EB%B2%95%EC%9D%B8%EC%84%B8&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "error": null
     },
     {
@@ -2947,9 +2866,9 @@
       "category": "dispute",
       "name": "대법원 조세판결",
       "url": "https://news.google.com/rss/search?q=%EB%8C%80%EB%B2%95%EC%9B%90%20%EB%B2%95%EC%9D%B8%EC%84%B8%20%ED%8C%90%EA%B2%B0&hl=ko&gl=KR&ceid=KR:ko",
-      "ok": false,
-      "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1,
+      "error": null
     },
     {
       "kind": "category",
@@ -2966,7 +2885,7 @@
       "name": "과세전적부심·이의신청",
       "url": "https://news.google.com/rss/search?q=%EA%B3%BC%EC%84%B8%EC%A0%84%EC%A0%81%EB%B6%80%EC%8B%AC%EC%82%AC&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "error": null
     },
     {
@@ -2983,9 +2902,9 @@
       "category": "intl",
       "name": "글로벌 최저한세",
       "url": "https://news.google.com/rss/search?q=%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%B5%9C%EC%A0%80%ED%95%9C%EC%84%B8%20%ED%95%84%EB%9D%BC2&hl=ko&gl=KR&ceid=KR:ko",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "kind": "category",
@@ -2993,7 +2912,7 @@
       "name": "국제조세",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%EC%A0%9C%EC%A1%B0%EC%84%B8%20%EC%A1%B0%EC%A0%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -3002,7 +2921,7 @@
       "name": "원천징수·조세조약",
       "url": "https://news.google.com/rss/search?q=%EC%A1%B0%EC%84%B8%EC%A1%B0%EC%95%BD%20%EC%9B%90%EC%B2%9C%EC%A7%95%EC%88%98%20%EC%84%B8%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -3029,7 +2948,7 @@
       "name": "SK그룹 세무",
       "url": "https://news.google.com/rss/search?q=SK%EA%B7%B8%EB%A3%B9%20%EC%84%B8%EA%B8%88%20%EA%B5%AD%EC%84%B8%EC%B2%AD&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "error": null
     },
     {
@@ -3064,9 +2983,9 @@
       "category": "group",
       "name": "부당행위계산부인",
       "url": "https://news.google.com/rss/search?q=%EB%B6%80%EB%8B%B9%ED%96%89%EC%9C%84%EA%B3%84%EC%82%B0%EB%B6%80%EC%9D%B8&hl=ko&gl=KR&ceid=KR:ko",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTPError: HTTP Error 429: Too Many Requests"
+      "error": null
     },
     {
       "kind": "category",
@@ -3119,7 +3038,7 @@
       "name": "국세청 보도자료",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%EC%84%B8%EC%B2%AD%20%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 0,
+      "count": 10,
       "error": null
     },
     {
@@ -3128,7 +3047,7 @@
       "name": "국세청 동향",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%EC%84%B8%EC%B2%AD&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 35,
+      "count": 34,
       "error": null
     },
     {
@@ -3146,7 +3065,7 @@
       "name": "예규·유권해석",
       "url": "https://news.google.com/rss/search?q=%EA%B5%AD%EC%84%B8%EC%B2%AD%20%EC%98%88%EA%B7%9C%20%EC%9C%A0%EA%B6%8C%ED%95%B4%EC%84%9D&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -3164,7 +3083,7 @@
       "name": "일간NTN",
       "url": "https://www.intn.co.kr/rss/allArticle.xml",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null
     },
     {
@@ -3173,7 +3092,7 @@
       "name": "세정일보",
       "url": "https://www.sejungilbo.com/rss/allArticle.xml",
       "ok": true,
-      "count": 38,
+      "count": 35,
       "error": null
     },
     {
@@ -3191,7 +3110,7 @@
       "name": "조세일보",
       "url": "https://news.google.com/rss/search?q=site%3Ajoseilbo.com%20%EC%84%B8%EA%B8%88&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -3200,7 +3119,7 @@
       "name": "한국세정신문",
       "url": "https://news.google.com/rss/search?q=site%3Ataxtimes.co.kr&hl=ko&gl=KR&ceid=KR:ko",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
